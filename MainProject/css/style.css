@@ -1,0 +1,60 @@
+﻿@charset "utf-8";
+/* CSS Document */
+/*#wrapper{ margin:0px auto;position:relative; width:1000px;}*/
+
+/*background*/
+.custimer-list{ background:url(../images/Custommer%20list.jpg) top center no-repeat; height:844px;}
+.bg7-1{ background:url(../images/Impor%20sale%20data%207-1.jpg) top center no-repeat; height:844px; }
+.bg7-2{ background:url(../images/Impor%20sale%20data%207-2.jpg) top center no-repeat; height:844px; }
+.bg-8-1{ background:url(../images/Impor%20sale%20data%208-1.jpg) top center no-repeat; height:844px; }
+.bg-8-2{ background:url(../images/Impor%20sale%20data%208-2.jpg) top center no-repeat; height:844px; }
+.bg-9-1{ background:url(../images/Impor%20sale%20data%209-1.jpg) top center no-repeat; height:844px; }
+.product-list{ background:url(../images/List%20Product.jpg) top center no-repeat; height:844px; }
+.tender-aplite-list{ background:url(../images/tender%20applied%20date%20of%20tender.jpg) top center no-repeat; height:952px; }
+.tender-update{ background:url(../images/tender%20update.jpg) top center no-repeat; height:965px; }
+.tender-list{ background:url(../images/Tender%20list.jpg) top center no-repeat; height:844px; }
+
+
+ .trCheckBox td
+            {
+                width: 120px;
+                padding: 3px 0px;
+            }
+/*process*/
+.process{ position:absolute; right:70px; top:207px;}
+.process a{ color:#333;}
+.process a:hover{ color:#39F;}
+.process1{ position:absolute; right:70px; top:205px;}
+.process1 a{ color:#333;}
+.process1 a:hover{ color:#39F;}
+.edit{ position:absolute; right:80px; top:299px;}
+
+/*menu navigation--*/
+/*.menu-vavi {
+	list-style:none; width:581px; padding:0 10px;
+	background:url(../images/Impor.jpg) no-repeat;
+	height:29px;right:32px;top:22px;
+	position:absolute;
+}
+.dropdown {
+	background:url(../images/line-menu.jpg) right no-repeat;
+	height:29px;
+	line-height:29px;
+	width:97px;	
+	float:left; margin-left:10px;}
+.dropdown dt {cursor:pointer;height:29px;}
+.dropdown dt a{ font-size:14px}
+.dropdown dd {position:absolute; overflow:hidden; display:none; background:#569fc2; z-index:200; opacity:0;margin-left:-10px; font-size:14px; margin-top:-1px;}
+.dropdown ul {width:170px;list-style:none; border-bottom: 1px solid #016aa3;border-right: 1px solid #016aa3; border-left: 1px solid #016aa3;}
+.dropdown li {display:block ;border-bottom:1px solid #C5C5C5;border-top:1px solid #016aa3; background:url(../images/bg-menu.jpg) repeat-x; font-size:12px; color:#333; padding:0px 5px;height:30px; line-height:30px;}
+.dropdown li a {background:url(../images/icon-ser.png) left no-repeat; padding-left:15px; }
+.dropdown li:hover{ background:#4792b9}
+/*icon*/
+/*
+.icon-1{ background:url(../images/basket.png) no-repeat left; display:block; padding-left: 20px;}
+.icon-2{ background:url(../images/archives.png) no-repeat left; display:block; padding-left: 20px;}
+.icon-3{ background:url(../images/user.png) no-repeat left; display:block; padding-left: 20px;}
+.icon-4{ background:url(../images/settings.png) no-repeat left; display:block; padding-left: 20px; margin-left:10px;}
+*/
+
+.alert{color:red; font-size:8pt;}

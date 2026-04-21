@@ -1,0 +1,849 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="SERVIERModelStoreContainer" CdmEntityContainer="MainProjectEntities">
+    <FunctionImportMapping FunctionImportName="p_TTerritory_Rows" FunctionName="SERVIERModel.Store.p_TTerritory_Rows" />
+    <EntitySetMapping Name="TAreas">
+      <EntityTypeMapping TypeName="MainProjectModel.TArea">
+        <MappingFragment StoreEntitySet="TArea">
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="SortOrder" ColumnName="SortOrder" />
+          <ScalarProperty Name="RegionID" ColumnName="RegionID" />
+          <ScalarProperty Name="AreaName" ColumnName="AreaName" />
+          <ScalarProperty Name="AreaID" ColumnName="AreaID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TSubTerritories">
+      <EntityTypeMapping TypeName="MainProjectModel.TSubTerritory">
+        <MappingFragment StoreEntitySet="TSubTerritory">
+          <ScalarProperty Name="TerID" ColumnName="TerID" />
+          <ScalarProperty Name="SubTerName" ColumnName="SubTerName" />
+          <ScalarProperty Name="SubTerID" ColumnName="SubTerID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TTerritories">
+      <EntityTypeMapping TypeName="MainProjectModel.TTerritory">
+        <MappingFragment StoreEntitySet="TTerritory">
+          <ScalarProperty Name="AreaID" ColumnName="AreaID" />
+          <ScalarProperty Name="TerName" ColumnName="TerName" />
+          <ScalarProperty Name="TerID" ColumnName="TerID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBaseCodes">
+      <EntityTypeMapping TypeName="MainProjectModel.TBaseCode">
+        <MappingFragment StoreEntitySet="TBaseCode">
+          <ScalarProperty Name="Option3" ColumnName="Option3" />
+          <ScalarProperty Name="Option2" ColumnName="Option2" />
+          <ScalarProperty Name="Option1" ColumnName="Option1" />
+          <ScalarProperty Name="SortOrder" ColumnName="SortOrder" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="GroupID" ColumnName="GroupID" />
+          <ScalarProperty Name="BaseID" ColumnName="BaseID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TGroupBaseCodes">
+      <EntityTypeMapping TypeName="MainProjectModel.TGroupBaseCode">
+        <MappingFragment StoreEntitySet="TGroupBaseCode">
+          <ScalarProperty Name="KeyWord" ColumnName="KeyWord" />
+          <ScalarProperty Name="SortOrder" ColumnName="SortOrder" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="GroupID" ColumnName="GroupID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TConfigs">
+      <EntityTypeMapping TypeName="MainProjectModel.TConfig">
+        <MappingFragment StoreEntitySet="TConfig">
+          <ScalarProperty Name="ConfigType" ColumnName="ConfigType" />
+          <ScalarProperty Name="ConfigValue" ColumnName="ConfigValue" />
+          <ScalarProperty Name="ConfigName" ColumnName="ConfigName" />
+          <ScalarProperty Name="ConfigID" ColumnName="ConfigID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TRegions">
+      <EntityTypeMapping TypeName="MainProjectModel.TRegion">
+        <MappingFragment StoreEntitySet="TRegion">
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="SortOrder" ColumnName="SortOrder" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="RegionName" ColumnName="RegionName" />
+          <ScalarProperty Name="RegionID" ColumnName="RegionID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TCustomers">
+      <EntityTypeMapping TypeName="MainProjectModel.TCustomer">
+        <MappingFragment StoreEntitySet="TCustomer">
+          <ScalarProperty Name="Last_Update_Tmp" ColumnName="Last_Update_Tmp" />
+          <ScalarProperty Name="Ke_Hoach_Tmp" ColumnName="Ke_Hoach_Tmp" />
+          <ScalarProperty Name="Ket_Qua_Tmp" ColumnName="Ket_Qua_Tmp" />
+          <ScalarProperty Name="Noi_Dung_Trao_Doi_Tmp" ColumnName="Noi_Dung_Trao_Doi_Tmp" />
+          <ScalarProperty Name="Chuong_Trinh_Quan_Tam" ColumnName="Chuong_Trinh_Quan_Tam" />
+          <ScalarProperty Name="Total_Payment" ColumnName="Total_Payment" />
+          <ScalarProperty Name="Total_Contract" ColumnName="Total_Contract" />
+          <ScalarProperty Name="NDD_Phong_Ban" ColumnName="NDD_Phong_Ban" />
+          <ScalarProperty Name="KH_Cong_Ty" ColumnName="KH_Cong_Ty" />
+          <ScalarProperty Name="Tiem_Nang_ID" ColumnName="Tiem_Nang_ID" />
+          <ScalarProperty Name="Staff_ID" ColumnName="Staff_ID" />
+          <ScalarProperty Name="Linh_Vuc_ID" ColumnName="Linh_Vuc_ID" />
+          <ScalarProperty Name="Loai_Hinh_ID" ColumnName="Loai_Hinh_ID" />
+          <ScalarProperty Name="Qui_Mo" ColumnName="Qui_Mo" />
+          <ScalarProperty Name="Nganh_Nghe" ColumnName="Nganh_Nghe" />
+          <ScalarProperty Name="Modify_ID" ColumnName="Modify_ID" />
+          <ScalarProperty Name="Modify_Date" ColumnName="Modify_Date" />
+          <ScalarProperty Name="CustomerSource" ColumnName="CustomerSource" />
+          <ScalarProperty Name="BankOwner" ColumnName="BankOwner" />
+          <ScalarProperty Name="Bank" ColumnName="Bank" />
+          <ScalarProperty Name="BankCode" ColumnName="BankCode" />
+          <ScalarProperty Name="Note" ColumnName="Note" />
+          <ScalarProperty Name="CustomerSourceID" ColumnName="CustomerSourceID" />
+          <ScalarProperty Name="SubTerID" ColumnName="SubTerID" />
+          <ScalarProperty Name="TerID" ColumnName="TerID" />
+          <ScalarProperty Name="AreaID" ColumnName="AreaID" />
+          <ScalarProperty Name="RegionID" ColumnName="RegionID" />
+          <ScalarProperty Name="Reg_ID" ColumnName="Reg_ID" />
+          <ScalarProperty Name="RegDate" ColumnName="RegDate" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="CustomerTypeID" ColumnName="CustomerTypeID" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="Fax" ColumnName="Fax" />
+          <ScalarProperty Name="Tel" ColumnName="Tel" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Cap_Ngay_Tai" ColumnName="Cap_Ngay_Tai" />
+          <ScalarProperty Name="TaxCode" ColumnName="TaxCode" />
+          <ScalarProperty Name="ContactPhone" ColumnName="ContactPhone" />
+          <ScalarProperty Name="ContactEmail" ColumnName="ContactEmail" />
+          <ScalarProperty Name="ContactName" ColumnName="ContactName" />
+          <ScalarProperty Name="Address2" ColumnName="Address2" />
+          <ScalarProperty Name="Address1" ColumnName="Address1" />
+          <ScalarProperty Name="NDD_Gioi_Tinh" ColumnName="NDD_Gioi_Tinh" />
+          <ScalarProperty Name="NDD_Chuc_Vu" ColumnName="NDD_Chuc_Vu" />
+          <ScalarProperty Name="Nguoi_Dai_Dien" ColumnName="Nguoi_Dai_Dien" />
+          <ScalarProperty Name="CustomerName" ColumnName="CustomerName" />
+          <ScalarProperty Name="CustomerCode" ColumnName="CustomerCode" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TProducts">
+      <EntityTypeMapping TypeName="MainProjectModel.TProduct">
+        <MappingFragment StoreEntitySet="TProduct">
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="MetaDescription" ColumnName="MetaDescription" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="str8" ColumnName="str8" />
+          <ScalarProperty Name="str7" ColumnName="str7" />
+          <ScalarProperty Name="str6" ColumnName="str6" />
+          <ScalarProperty Name="str5" ColumnName="str5" />
+          <ScalarProperty Name="str4" ColumnName="str4" />
+          <ScalarProperty Name="str3" ColumnName="str3" />
+          <ScalarProperty Name="str2" ColumnName="str2" />
+          <ScalarProperty Name="str1" ColumnName="str1" />
+          <ScalarProperty Name="Price_Text_Bef" ColumnName="Price_Text_Bef" />
+          <ScalarProperty Name="Price_Text" ColumnName="Price_Text" />
+          <ScalarProperty Name="CurrencyID" ColumnName="CurrencyID" />
+          <ScalarProperty Name="CountView" ColumnName="CountView" />
+          <ScalarProperty Name="ModifyDate" ColumnName="ModifyDate" />
+          <ScalarProperty Name="RegDate" ColumnName="RegDate" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="SortOrder" ColumnName="SortOrder" />
+          <ScalarProperty Name="WeightClassID" ColumnName="WeightClassID" />
+          <ScalarProperty Name="Weight" ColumnName="Weight" />
+          <ScalarProperty Name="DateAvailable" ColumnName="DateAvailable" />
+          <ScalarProperty Name="TaxClassID" ColumnName="TaxClassID" />
+          <ScalarProperty Name="Price2" ColumnName="Price2" />
+          <ScalarProperty Name="Price1" ColumnName="Price1" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Shipping" ColumnName="Shipping" />
+          <ScalarProperty Name="ManufacturerID" ColumnName="ManufacturerID" />
+          <ScalarProperty Name="Category_ID" ColumnName="Category_ID" />
+          <ScalarProperty Name="Image" ColumnName="Image" />
+          <ScalarProperty Name="StockStatusID" ColumnName="StockStatusID" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="Keyword" ColumnName="Keyword" />
+          <ScalarProperty Name="Model" ColumnName="Model" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TBuys">
+      <EntityTypeMapping TypeName="MainProjectModel.TBuy">
+        <MappingFragment StoreEntitySet="TBuy">
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="ForMonth" ColumnName="ForMonth" />
+          <ScalarProperty Name="Note" ColumnName="Note" />
+          <ScalarProperty Name="Payer" ColumnName="Payer" />
+          <ScalarProperty Name="Payment_Date" ColumnName="Payment_Date" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="VAT" ColumnName="VAT" />
+          <ScalarProperty Name="Value_Bef_Vat" ColumnName="Value_Bef_Vat" />
+          <ScalarProperty Name="Supplier" ColumnName="Supplier" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Buy_Type" ColumnName="Buy_Type" />
+          <ScalarProperty Name="Buy_ID" ColumnName="Buy_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TCommonFiles">
+      <EntityTypeMapping TypeName="MainProjectModel.TCommonFile">
+        <MappingFragment StoreEntitySet="TCommonFile">
+          <ScalarProperty Name="RegDate" ColumnName="RegDate" />
+          <ScalarProperty Name="MimeType" ColumnName="MimeType" />
+          <ScalarProperty Name="FileSize" ColumnName="FileSize" />
+          <ScalarProperty Name="ServerFilePath" ColumnName="ServerFilePath" />
+          <ScalarProperty Name="ServerFileName" ColumnName="ServerFileName" />
+          <ScalarProperty Name="RealFileName" ColumnName="RealFileName" />
+          <ScalarProperty Name="CommonFileID" ColumnName="CommonFileID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TContracts">
+      <EntityTypeMapping TypeName="MainProjectModel.TContract">
+        <MappingFragment StoreEntitySet="TContract">
+          <ScalarProperty Name="Value4" ColumnName="Value4" />
+          <ScalarProperty Name="Value3" ColumnName="Value3" />
+          <ScalarProperty Name="Value2" ColumnName="Value2" />
+          <ScalarProperty Name="Value1" ColumnName="Value1" />
+          <ScalarProperty Name="Renew_Email_Send_Date" ColumnName="Renew_Email_Send_Date" />
+          <ScalarProperty Name="Renew_Email_Content" ColumnName="Renew_Email_Content" />
+          <ScalarProperty Name="Renew_Email_Subject" ColumnName="Renew_Email_Subject" />
+          <ScalarProperty Name="Renew_Note" ColumnName="Renew_Note" />
+          <ScalarProperty Name="Renew_Continue" ColumnName="Renew_Continue" />
+          <ScalarProperty Name="Renew_Value_Host" ColumnName="Renew_Value_Host" />
+          <ScalarProperty Name="Renew_Value" ColumnName="Renew_Value" />
+          <ScalarProperty Name="Renew_Date" ColumnName="Renew_Date" />
+          <ScalarProperty Name="Expire_Date" ColumnName="Expire_Date" />
+          <ScalarProperty Name="Option_4" ColumnName="Option_4" />
+          <ScalarProperty Name="Option_3" ColumnName="Option_3" />
+          <ScalarProperty Name="Option_2" ColumnName="Option_2" />
+          <ScalarProperty Name="Option_1" ColumnName="Option_1" />
+          <ScalarProperty Name="Hosting_Package" ColumnName="Hosting_Package" />
+          <ScalarProperty Name="Modify_ID" ColumnName="Modify_ID" />
+          <ScalarProperty Name="Modify_Date" ColumnName="Modify_Date" />
+          <ScalarProperty Name="Create_By" ColumnName="Create_By" />
+          <ScalarProperty Name="Is_Renew" ColumnName="Is_Renew" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="Domain" ColumnName="Domain" />
+          <ScalarProperty Name="Is_Individual" ColumnName="Is_Individual" />
+          <ScalarProperty Name="FileID" ColumnName="FileID" />
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="UserID" ColumnName="UserID" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="Note" ColumnName="Note" />
+          <ScalarProperty Name="PaymentPersen" ColumnName="PaymentPersen" />
+          <ScalarProperty Name="EndDate" ColumnName="EndDate" />
+          <ScalarProperty Name="Is_Appendix" ColumnName="Is_Appendix" />
+          <ScalarProperty Name="Days" ColumnName="Days" />
+          <ScalarProperty Name="Day_Demo" ColumnName="Day_Demo" />
+          <ScalarProperty Name="BeginDate" ColumnName="BeginDate" />
+          <ScalarProperty Name="SignDate" ColumnName="SignDate" />
+          <ScalarProperty Name="ValueNextYear" ColumnName="ValueNextYear" />
+          <ScalarProperty Name="Total" ColumnName="Total" />
+          <ScalarProperty Name="VAT" ColumnName="VAT" />
+          <ScalarProperty Name="ValueBefTax" ColumnName="ValueBefTax" />
+          <ScalarProperty Name="ContactTypeID" ColumnName="ContactTypeID" />
+          <ScalarProperty Name="ContractCode" ColumnName="ContractCode" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TEmployees">
+      <EntityTypeMapping TypeName="MainProjectModel.TEmployee">
+        <MappingFragment StoreEntitySet="TEmployee">
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="JobTitleID" ColumnName="JobTitleID" />
+          <ScalarProperty Name="InputingDate" ColumnName="InputingDate" />
+          <ScalarProperty Name="TeamID" ColumnName="TeamID" />
+          <ScalarProperty Name="Address2" ColumnName="Address2" />
+          <ScalarProperty Name="Address1" ColumnName="Address1" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Tel" ColumnName="Tel" />
+          <ScalarProperty Name="BankAccount" ColumnName="BankAccount" />
+          <ScalarProperty Name="SocialCode" ColumnName="SocialCode" />
+          <ScalarProperty Name="Image" ColumnName="Image" />
+          <ScalarProperty Name="EmpName" ColumnName="EmpName" />
+          <ScalarProperty Name="EmpCode" ColumnName="EmpCode" />
+          <ScalarProperty Name="EmpID" ColumnName="EmpID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TEstimatePays">
+      <EntityTypeMapping TypeName="MainProjectModel.TEstimatePay">
+        <MappingFragment StoreEntitySet="TEstimatePay">
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="ForMonth" ColumnName="ForMonth" />
+          <ScalarProperty Name="Note" ColumnName="Note" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Est_Pay_ID" ColumnName="Est_Pay_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TEstimateReceives">
+      <EntityTypeMapping TypeName="MainProjectModel.TEstimateReceive">
+        <MappingFragment StoreEntitySet="TEstimateReceive">
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="ForMonth" ColumnName="ForMonth" />
+          <ScalarProperty Name="Note" ColumnName="Note" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Est_Receive_ID" ColumnName="Est_Receive_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TJobTitles">
+      <EntityTypeMapping TypeName="MainProjectModel.TJobTitle">
+        <MappingFragment StoreEntitySet="TJobTitle">
+          <ScalarProperty Name="Keyword" ColumnName="Keyword" />
+          <ScalarProperty Name="ShortName" ColumnName="ShortName" />
+          <ScalarProperty Name="JobTitleName" ColumnName="JobTitleName" />
+          <ScalarProperty Name="SortOrder" ColumnName="SortOrder" />
+          <ScalarProperty Name="JobTitleID" ColumnName="JobTitleID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TLanguages">
+      <EntityTypeMapping TypeName="MainProjectModel.TLanguage">
+        <MappingFragment StoreEntitySet="TLanguage">
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="SortOrder" ColumnName="SortOrder" />
+          <ScalarProperty Name="FileName" ColumnName="FileName" />
+          <ScalarProperty Name="Directory" ColumnName="Directory" />
+          <ScalarProperty Name="Image" ColumnName="Image" />
+          <ScalarProperty Name="Locale" ColumnName="Locale" />
+          <ScalarProperty Name="Code" ColumnName="Code" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="LanguageID" ColumnName="LanguageID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TPayments">
+      <EntityTypeMapping TypeName="MainProjectModel.TPayment">
+        <MappingFragment StoreEntitySet="TPayment">
+          <ScalarProperty Name="EmpReceivedID" ColumnName="EmpReceivedID" />
+          <ScalarProperty Name="PaymentBank" ColumnName="PaymentBank" />
+          <ScalarProperty Name="PaymentAccount" ColumnName="PaymentAccount" />
+          <ScalarProperty Name="PaymentTypeID" ColumnName="PaymentTypeID" />
+          <ScalarProperty Name="PaymentDate" ColumnName="PaymentDate" />
+          <ScalarProperty Name="PaymentValue" ColumnName="PaymentValue" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="PaymentID" ColumnName="PaymentID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TProduct_HopDong">
+      <EntityTypeMapping TypeName="MainProjectModel.TProduct_HopDong">
+        <MappingFragment StoreEntitySet="TProduct_HopDong">
+          <ScalarProperty Name="Ngay_Hen_Thanh_Toan" ColumnName="Ngay_Hen_Thanh_Toan" />
+          <ScalarProperty Name="Giam_Tien_Le" ColumnName="Giam_Tien_Le" />
+          <ScalarProperty Name="Giam_Gia" ColumnName="Giam_Gia" />
+          <ScalarProperty Name="Thanh_Toan" ColumnName="Thanh_Toan" />
+          <ScalarProperty Name="Loai_HD" ColumnName="Loai_HD" />
+          <ScalarProperty Name="status" ColumnName="status" />
+          <ScalarProperty Name="CreateDate" ColumnName="CreateDate" />
+          <ScalarProperty Name="Tien_Thoi" ColumnName="Tien_Thoi" />
+          <ScalarProperty Name="Khach_Dem" ColumnName="Khach_Dem" />
+          <ScalarProperty Name="Dat_Coc" ColumnName="Dat_Coc" />
+          <ScalarProperty Name="Total" ColumnName="Total" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="Ma_KH" ColumnName="Ma_KH" />
+          <ScalarProperty Name="HopDongID" ColumnName="HopDongID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TProduct_HopDong_Detail">
+      <EntityTypeMapping TypeName="MainProjectModel.TProduct_HopDong_Detail">
+        <MappingFragment StoreEntitySet="TProduct_HopDong_Detail">
+          <ScalarProperty Name="Thanh_tien" ColumnName="Thanh_tien" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="status" ColumnName="status" />
+          <ScalarProperty Name="Giam_Gia" ColumnName="Giam_Gia" />
+          <ScalarProperty Name="Giam_Gia_Phan_Tram" ColumnName="Giam_Gia_Phan_Tram" />
+          <ScalarProperty Name="So_Luong" ColumnName="So_Luong" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="HopDongID" ColumnName="HopDongID" />
+          <ScalarProperty Name="DetailID" ColumnName="DetailID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TProjects">
+      <EntityTypeMapping TypeName="MainProjectModel.TProject">
+        <MappingFragment StoreEntitySet="TProject">
+          <ScalarProperty Name="Note" ColumnName="Note" />
+          <ScalarProperty Name="EmployeeID" ColumnName="EmployeeID" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="WebsiteID" ColumnName="WebsiteID" />
+          <ScalarProperty Name="HostID" ColumnName="HostID" />
+          <ScalarProperty Name="DomainName" ColumnName="DomainName" />
+          <ScalarProperty Name="ProjectTypeID" ColumnName="ProjectTypeID" />
+          <ScalarProperty Name="EndDate" ColumnName="EndDate" />
+          <ScalarProperty Name="StartDate" ColumnName="StartDate" />
+          <ScalarProperty Name="RegDate" ColumnName="RegDate" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+          <ScalarProperty Name="ProjectID" ColumnName="ProjectID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TSalaries">
+      <EntityTypeMapping TypeName="MainProjectModel.TSalary">
+        <MappingFragment StoreEntitySet="TSalary">
+          <ScalarProperty Name="Modify_ID" ColumnName="Modify_ID" />
+          <ScalarProperty Name="Modify_Date" ColumnName="Modify_Date" />
+          <ScalarProperty Name="Create_ID" ColumnName="Create_ID" />
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="User_ID" ColumnName="User_ID" />
+          <ScalarProperty Name="Month" ColumnName="Month" />
+          <ScalarProperty Name="Year" ColumnName="Year" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TSalary_Detail">
+      <EntityTypeMapping TypeName="MainProjectModel.TSalary_Detail">
+        <MappingFragment StoreEntitySet="TSalary_Detail">
+          <ScalarProperty Name="Sort_Order" ColumnName="Sort_Order" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Type" ColumnName="Type" />
+          <ScalarProperty Name="User_ID" ColumnName="User_ID" />
+          <ScalarProperty Name="Salary_ID" ColumnName="Salary_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TSalaryLevels">
+      <EntityTypeMapping TypeName="MainProjectModel.TSalaryLevel">
+        <MappingFragment StoreEntitySet="TSalaryLevel">
+          <ScalarProperty Name="To_Date" ColumnName="To_Date" />
+          <ScalarProperty Name="From_Date" ColumnName="From_Date" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="Sale_To" ColumnName="Sale_To" />
+          <ScalarProperty Name="Sale_From" ColumnName="Sale_From" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TSales">
+      <EntityTypeMapping TypeName="MainProjectModel.TSale">
+        <MappingFragment StoreEntitySet="TSales">
+          <ScalarProperty Name="Option_5" ColumnName="Option_5" />
+          <ScalarProperty Name="Option_4" ColumnName="Option_4" />
+          <ScalarProperty Name="Option_3" ColumnName="Option_3" />
+          <ScalarProperty Name="Option_2" ColumnName="Option_2" />
+          <ScalarProperty Name="Option_1" ColumnName="Option_1" />
+          <ScalarProperty Name="Is_Renew" ColumnName="Is_Renew" />
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="Note" ColumnName="Note" />
+          <ScalarProperty Name="Cashier_Date" ColumnName="Cashier_Date" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="VAT" ColumnName="VAT" />
+          <ScalarProperty Name="Value_Bef_VAT" ColumnName="Value_Bef_VAT" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+          <ScalarProperty Name="UserID" ColumnName="UserID" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="Sale_Type" ColumnName="Sale_Type" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="SaleID" ColumnName="SaleID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TProduct_Nhap_Xuat_Ton_Tru">
+      <EntityTypeMapping TypeName="MainProjectModel.TProduct_Nhap_Xuat_Ton_Tru">
+        <MappingFragment StoreEntitySet="TProduct_Nhap_Xuat_Ton_Tru">
+          <ScalarProperty Name="So_Luong_Ton" ColumnName="So_Luong_Ton" />
+          <ScalarProperty Name="ID_Ref" ColumnName="ID_Ref" />
+          <ScalarProperty Name="CreateUser" ColumnName="CreateUser" />
+          <ScalarProperty Name="CreateDate" ColumnName="CreateDate" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="Loai" ColumnName="Loai" />
+          <ScalarProperty Name="So_Luong" ColumnName="So_Luong" />
+          <ScalarProperty Name="CuaHangID" ColumnName="CuaHangID" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TProduct_SoLuong_Theo_CuaHang">
+      <EntityTypeMapping TypeName="MainProjectModel.TProduct_SoLuong_Theo_CuaHang">
+        <MappingFragment StoreEntitySet="TProduct_SoLuong_Theo_CuaHang">
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="CuaHangID" ColumnName="CuaHangID" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_ChuongTrinh">
+      <EntityTypeMapping TypeName="MainProjectModel.A_ChuongTrinh">
+        <MappingFragment StoreEntitySet="A_ChuongTrinh">
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="Sort_Order" ColumnName="Sort_Order" />
+          <ScalarProperty Name="Ten_Viet_Tat" ColumnName="Ten_Viet_Tat" />
+          <ScalarProperty Name="Ten_Tieng_Anh" ColumnName="Ten_Tieng_Anh" />
+          <ScalarProperty Name="Ten_Chuong_Trinh" ColumnName="Ten_Chuong_Trinh" />
+          <ScalarProperty Name="Bo_Chuong_Trinh" ColumnName="Bo_Chuong_Trinh" />
+          <ScalarProperty Name="Chuong_Trinh_ID" ColumnName="Chuong_Trinh_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Giang_Vien">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Giang_Vien">
+        <MappingFragment StoreEntitySet="A_Giang_Vien">
+          <ScalarProperty Name="ChiNhanh" ColumnName="ChiNhanh" />
+          <ScalarProperty Name="NganHang" ColumnName="NganHang" />
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="Tai_Khoan_Bank" ColumnName="Tai_Khoan_Bank" />
+          <ScalarProperty Name="CMND" ColumnName="CMND" />
+          <ScalarProperty Name="Dien_Thoai" ColumnName="Dien_Thoai" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="Giang_Vien_ID" ColumnName="Giang_Vien_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_HocVien">
+      <EntityTypeMapping TypeName="MainProjectModel.A_HocVien">
+        <MappingFragment StoreEntitySet="A_HocVien">
+          <ScalarProperty Name="Gender" ColumnName="Gender" />
+          <ScalarProperty Name="Birthday" ColumnName="Birthday" />
+          <ScalarProperty Name="Email2" ColumnName="Email2" />
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+          <ScalarProperty Name="Nguoi_Tao" ColumnName="Nguoi_Tao" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Di_Dong" ColumnName="Di_Dong" />
+          <ScalarProperty Name="Chuc_Vu" ColumnName="Chuc_Vu" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="Hoc_Vien_ID" ColumnName="Hoc_Vien_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_Giang_Vien">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_Giang_Vien">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_Giang_Vien">
+          <ScalarProperty Name="Danh_gia_Tieu_Chi_3" ColumnName="Danh_gia_Tieu_Chi_3" />
+          <ScalarProperty Name="Danh_gia_Tieu_Chi_2" ColumnName="Danh_gia_Tieu_Chi_2" />
+          <ScalarProperty Name="Danh_gia_Tieu_Chi_1" ColumnName="Danh_gia_Tieu_Chi_1" />
+          <ScalarProperty Name="Ghi_Chu" ColumnName="Ghi_Chu" />
+          <ScalarProperty Name="Ngay_Thanh_Toan" ColumnName="Ngay_Thanh_Toan" />
+          <ScalarProperty Name="Trang_Thai_Thanh_Toan" ColumnName="Trang_Thai_Thanh_Toan" />
+          <ScalarProperty Name="Giang_Phi" ColumnName="Giang_Phi" />
+          <ScalarProperty Name="Khoa_Hoc_ID" ColumnName="Khoa_Hoc_ID" />
+          <ScalarProperty Name="Giang_Vien_ID" ColumnName="Giang_Vien_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_Hoc_Vien">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_Hoc_Vien">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_Hoc_Vien">
+          <ScalarProperty Name="Ngay_Xuat" ColumnName="Ngay_Xuat" />
+          <ScalarProperty Name="So_Hoa_Don" ColumnName="So_Hoa_Don" />
+          <ScalarProperty Name="Cong_Ty" ColumnName="Cong_Ty" />
+          <ScalarProperty Name="Hinh_Thuc_Dong" ColumnName="Hinh_Thuc_Dong" />
+          <ScalarProperty Name="Ngay_Dong_Phi" ColumnName="Ngay_Dong_Phi" />
+          <ScalarProperty Name="Nhan_Vien_Tu_Van" ColumnName="Nhan_Vien_Tu_Van" />
+          <ScalarProperty Name="ID_Khoa_Hoc_Chuyen_P" ColumnName="ID_Khoa_Hoc_Chuyen_P" />
+          <ScalarProperty Name="Tinh_Trang_Hoc" ColumnName="Tinh_Trang_Hoc" />
+          <ScalarProperty Name="Trinh_Trang_Dong_Phi_P" ColumnName="Trinh_Trang_Dong_Phi_P" />
+          <ScalarProperty Name="Phi_Hoc_P" ColumnName="Phi_Hoc_P" />
+          <ScalarProperty Name="Hoc_Vien_ID" ColumnName="Hoc_Vien_ID" />
+          <ScalarProperty Name="Khoa_Hoc_ID" ColumnName="Khoa_Hoc_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TCustomer_NguoiLienLac">
+      <EntityTypeMapping TypeName="MainProjectModel.TCustomer_NguoiLienLac">
+        <MappingFragment StoreEntitySet="TCustomer_NguoiLienLac">
+          <ScalarProperty Name="Gioi_Tinh" ColumnName="Gioi_Tinh" />
+          <ScalarProperty Name="TinhCach" ColumnName="TinhCach" />
+          <ScalarProperty Name="Email2" ColumnName="Email2" />
+          <ScalarProperty Name="Di_Dong2" ColumnName="Di_Dong2" />
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="Phong_Ban" ColumnName="Phong_Ban" />
+          <ScalarProperty Name="Mo_Ta" ColumnName="Mo_Ta" />
+          <ScalarProperty Name="Trang_Thai" ColumnName="Trang_Thai" />
+          <ScalarProperty Name="Chuc_Vu" ColumnName="Chuc_Vu" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Di_Dong" ColumnName="Di_Dong" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TCustomer_NhatKyLamViec">
+      <EntityTypeMapping TypeName="MainProjectModel.TCustomer_NhatKyLamViec">
+        <MappingFragment StoreEntitySet="TCustomer_NhatKyLamViec">
+          <ScalarProperty Name="Loai_KH" ColumnName="Loai_KH" />
+          <ScalarProperty Name="ChuongTrinhQuanTam" ColumnName="ChuongTrinhQuanTam" />
+          <ScalarProperty Name="Ke_Hoach" ColumnName="Ke_Hoach" />
+          <ScalarProperty Name="Ket_Qua" ColumnName="Ket_Qua" />
+          <ScalarProperty Name="Noi_Dung_Trao_Doi" ColumnName="Noi_Dung_Trao_Doi" />
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc">
+          <ScalarProperty Name="Gia_Tri_Dac_Biet_P7" ColumnName="Gia_Tri_Dac_Biet_P7" />
+          <ScalarProperty Name="Gia_Tri_Dac_Biet_P6" ColumnName="Gia_Tri_Dac_Biet_P6" />
+          <ScalarProperty Name="Gia_Tri_Dac_Biet_P5" ColumnName="Gia_Tri_Dac_Biet_P5" />
+          <ScalarProperty Name="Gia_Tri_Dac_Biet_P4" ColumnName="Gia_Tri_Dac_Biet_P4" />
+          <ScalarProperty Name="Tong_Ket_Danh_Gia_HV" ColumnName="Tong_Ket_Danh_Gia_HV" />
+          <ScalarProperty Name="Ghi_chu" ColumnName="Ghi_chu" />
+          <ScalarProperty Name="Update_Date" ColumnName="Update_Date" />
+          <ScalarProperty Name="Create_Date" ColumnName="Create_Date" />
+          <ScalarProperty Name="Nguoi_Sua" ColumnName="Nguoi_Sua" />
+          <ScalarProperty Name="Nguoi_Tao" ColumnName="Nguoi_Tao" />
+          <ScalarProperty Name="Gia_Tri_Dac_Biet_P3" ColumnName="Gia_Tri_Dac_Biet_P3" />
+          <ScalarProperty Name="Gia_Tri_Dac_Biet_P2" ColumnName="Gia_Tri_Dac_Biet_P2" />
+          <ScalarProperty Name="Gia_Tri_Dac_Biet_P1" ColumnName="Gia_Tri_Dac_Biet_P1" />
+          <ScalarProperty Name="Gia_Tri_Uu_Dai_P" ColumnName="Gia_Tri_Uu_Dai_P" />
+          <ScalarProperty Name="Gia_Tri" ColumnName="Gia_Tri" />
+          <ScalarProperty Name="Dia_Chi_Hoc_I" ColumnName="Dia_Chi_Hoc_I" />
+          <ScalarProperty Name="Thoi_Luong_Ho_Tro_I" ColumnName="Thoi_Luong_Ho_Tro_I" />
+          <ScalarProperty Name="Dia_Diem_Hoc_I" ColumnName="Dia_Diem_Hoc_I" />
+          <ScalarProperty Name="Thoi_Gian_Hoc_I" ColumnName="Thoi_Gian_Hoc_I" />
+          <ScalarProperty Name="Thoi_Luong" ColumnName="Thoi_Luong" />
+          <ScalarProperty Name="Tinh_Trang" ColumnName="Tinh_Trang" />
+          <ScalarProperty Name="Ma_Khoa_Hoc" ColumnName="Ma_Khoa_Hoc" />
+          <ScalarProperty Name="Ngay_Ket_Thuc" ColumnName="Ngay_Ket_Thuc" />
+          <ScalarProperty Name="Ngay_Khai_Giang" ColumnName="Ngay_Khai_Giang" />
+          <ScalarProperty Name="Thoi_Gian_P" ColumnName="Thoi_Gian_P" />
+          <ScalarProperty Name="Ten_Viet_Tat" ColumnName="Ten_Viet_Tat" />
+          <ScalarProperty Name="Ten_Chuong_Trinh" ColumnName="Ten_Chuong_Trinh" />
+          <ScalarProperty Name="Loai" ColumnName="Loai" />
+          <ScalarProperty Name="Khoa_Hoc_ID" ColumnName="Khoa_Hoc_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_VanPhongPham">
+      <EntityTypeMapping TypeName="MainProjectModel.A_VanPhongPham">
+        <MappingFragment StoreEntitySet="A_VanPhongPham">
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="Ma_VPP" ColumnName="Ma_VPP" />
+          <ScalarProperty Name="So_Luong_Ton" ColumnName="So_Luong_Ton" />
+          <ScalarProperty Name="Don_Vi_Tinh" ColumnName="Don_Vi_Tinh" />
+          <ScalarProperty Name="VPP_ID" ColumnName="VPP_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_VanPhongPham_NCC">
+      <EntityTypeMapping TypeName="MainProjectModel.A_VanPhongPham_NCC">
+        <MappingFragment StoreEntitySet="A_VanPhongPham_NCC">
+          <ScalarProperty Name="Ghi_Chu" ColumnName="Ghi_Chu" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Nguoi_Lien_He" ColumnName="Nguoi_Lien_He" />
+          <ScalarProperty Name="Dien_Thoai" ColumnName="Dien_Thoai" />
+          <ScalarProperty Name="Dia_Chi" ColumnName="Dia_Chi" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="NCC_ID" ColumnName="NCC_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_VanPhongPham_Nhap">
+      <EntityTypeMapping TypeName="MainProjectModel.A_VanPhongPham_Nhap">
+        <MappingFragment StoreEntitySet="A_VanPhongPham_Nhap">
+          <ScalarProperty Name="Ngay_Nhap" ColumnName="Ngay_Nhap" />
+          <ScalarProperty Name="Thanh_Tien" ColumnName="Thanh_Tien" />
+          <ScalarProperty Name="Don_Gia" ColumnName="Don_Gia" />
+          <ScalarProperty Name="So_Luong" ColumnName="So_Luong" />
+          <ScalarProperty Name="NCC_ID" ColumnName="NCC_ID" />
+          <ScalarProperty Name="VPP_ID" ColumnName="VPP_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_VanPhongPham_Xuat">
+      <EntityTypeMapping TypeName="MainProjectModel.A_VanPhongPham_Xuat">
+        <MappingFragment StoreEntitySet="A_VanPhongPham_Xuat">
+          <ScalarProperty Name="Ngay_Xuat" ColumnName="Ngay_Xuat" />
+          <ScalarProperty Name="So_Luong" ColumnName="So_Luong" />
+          <ScalarProperty Name="VPP_ID" ColumnName="VPP_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_DuTruKinhPhi">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_DuTruKinhPhi">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_DuTruKinhPhi">
+          <ScalarProperty Name="Nguoi_Duyet" ColumnName="Nguoi_Duyet" />
+          <ScalarProperty Name="Trang_Thai" ColumnName="Trang_Thai" />
+          <ScalarProperty Name="Index_VPP" ColumnName="Index_VPP" />
+          <ScalarProperty Name="Ngay_Sua" ColumnName="Ngay_Sua" />
+          <ScalarProperty Name="Ngay_Tao" ColumnName="Ngay_Tao" />
+          <ScalarProperty Name="Nguoi_Tao" ColumnName="Nguoi_Tao" />
+          <ScalarProperty Name="Khoa_Hoc_ID" ColumnName="Khoa_Hoc_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_DuTruKinhPhi_Detail">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_DuTruKinhPhi_Detail">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_DuTruKinhPhi_Detail">
+          <ScalarProperty Name="Keyword" ColumnName="Keyword" />
+          <ScalarProperty Name="Ghi_Chu" ColumnName="Ghi_Chu" />
+          <ScalarProperty Name="Thanh_Tien" ColumnName="Thanh_Tien" />
+          <ScalarProperty Name="Don_Gia" ColumnName="Don_Gia" />
+          <ScalarProperty Name="So_Ngay_Dao_Tao" ColumnName="So_Ngay_Dao_Tao" />
+          <ScalarProperty Name="So_Luong" ColumnName="So_Luong" />
+          <ScalarProperty Name="DVT" ColumnName="DVT" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="Loai" ColumnName="Loai" />
+          <ScalarProperty Name="Du_Tru_ID" ColumnName="Du_Tru_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_DuTruKinhPhi_Template">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_DuTruKinhPhi_Template">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_DuTruKinhPhi_Template">
+          <ScalarProperty Name="Keyword" ColumnName="Keyword" />
+          <ScalarProperty Name="Thu_Tu" ColumnName="Thu_Tu" />
+          <ScalarProperty Name="Loai_Khoa_Hoc" ColumnName="Loai_Khoa_Hoc" />
+          <ScalarProperty Name="Ghi_Chu" ColumnName="Ghi_Chu" />
+          <ScalarProperty Name="Thanh_Tien" ColumnName="Thanh_Tien" />
+          <ScalarProperty Name="Don_Gia" ColumnName="Don_Gia" />
+          <ScalarProperty Name="So_Ngay_Dao_Tao" ColumnName="So_Ngay_Dao_Tao" />
+          <ScalarProperty Name="So_Luong" ColumnName="So_Luong" />
+          <ScalarProperty Name="DVT" ColumnName="DVT" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="Loai" ColumnName="Loai" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_TaiSan">
+      <EntityTypeMapping TypeName="MainProjectModel.A_TaiSan">
+        <MappingFragment StoreEntitySet="A_TaiSan">
+          <ScalarProperty Name="Tinh_Trang" ColumnName="Tinh_Trang" />
+          <ScalarProperty Name="Modify_Date" ColumnName="Modify_Date" />
+          <ScalarProperty Name="Modify_ID" ColumnName="Modify_ID" />
+          <ScalarProperty Name="Reg_Date" ColumnName="Reg_Date" />
+          <ScalarProperty Name="Reg_ID" ColumnName="Reg_ID" />
+          <ScalarProperty Name="Ghi_Chu" ColumnName="Ghi_Chu" />
+          <ScalarProperty Name="NCC" ColumnName="NCC" />
+          <ScalarProperty Name="Trang_Thai" ColumnName="Trang_Thai" />
+          <ScalarProperty Name="Thanh_Tien" ColumnName="Thanh_Tien" />
+          <ScalarProperty Name="Don_Gia" ColumnName="Don_Gia" />
+          <ScalarProperty Name="Ngay_Mua" ColumnName="Ngay_Mua" />
+          <ScalarProperty Name="Ma_Hang" ColumnName="Ma_Hang" />
+          <ScalarProperty Name="So_Luong" ColumnName="So_Luong" />
+          <ScalarProperty Name="Don_Vi_Tinh" ColumnName="Don_Vi_Tinh" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TContractTypes">
+      <EntityTypeMapping TypeName="MainProjectModel.TContractType">
+        <MappingFragment StoreEntitySet="TContractType">
+          <ScalarProperty Name="Option_2" ColumnName="Option_2" />
+          <ScalarProperty Name="Option_1" ColumnName="Option_1" />
+          <ScalarProperty Name="Sort_Order" ColumnName="Sort_Order" />
+          <ScalarProperty Name="Contract_Type_Name" ColumnName="Contract_Type_Name" />
+          <ScalarProperty Name="Contract_Type_ID" ColumnName="Contract_Type_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_TamUng">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_TamUng">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_TamUng">
+          <ScalarProperty Name="Ngay_Duyet" ColumnName="Ngay_Duyet" />
+          <ScalarProperty Name="Nguoi_Duyet" ColumnName="Nguoi_Duyet" />
+          <ScalarProperty Name="Trang_Thai" ColumnName="Trang_Thai" />
+          <ScalarProperty Name="Ngay_Sua" ColumnName="Ngay_Sua" />
+          <ScalarProperty Name="Ngay_Tao" ColumnName="Ngay_Tao" />
+          <ScalarProperty Name="Nguoi_Tao" ColumnName="Nguoi_Tao" />
+          <ScalarProperty Name="Ngay_Thanh_Toan" ColumnName="Ngay_Thanh_Toan" />
+          <ScalarProperty Name="LyDo" ColumnName="LyDo" />
+          <ScalarProperty Name="Khoa_Hoc_ID" ColumnName="Khoa_Hoc_ID" />
+          <ScalarProperty Name="DuTru_ID" ColumnName="DuTru_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_TamUng_Detail">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_TamUng_Detail">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_TamUng_Detail">
+          <ScalarProperty Name="ID_DuTru_Detail" ColumnName="ID_DuTru_Detail" />
+          <ScalarProperty Name="ID_TamUng" ColumnName="ID_TamUng" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_QuyetToan">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_QuyetToan">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_QuyetToan">
+          <ScalarProperty Name="Nguoi_Duyet" ColumnName="Nguoi_Duyet" />
+          <ScalarProperty Name="Trang_Thai" ColumnName="Trang_Thai" />
+          <ScalarProperty Name="Index_VPP" ColumnName="Index_VPP" />
+          <ScalarProperty Name="Ngay_Sua" ColumnName="Ngay_Sua" />
+          <ScalarProperty Name="Ngay_Tao" ColumnName="Ngay_Tao" />
+          <ScalarProperty Name="Nguoi_Tao" ColumnName="Nguoi_Tao" />
+          <ScalarProperty Name="Khoa_Hoc_ID" ColumnName="Khoa_Hoc_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_QuyetToan_Detail">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_QuyetToan_Detail">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_QuyetToan_Detail">
+          <ScalarProperty Name="Keyword" ColumnName="Keyword" />
+          <ScalarProperty Name="Ghi_Chu" ColumnName="Ghi_Chu" />
+          <ScalarProperty Name="Thanh_Tien" ColumnName="Thanh_Tien" />
+          <ScalarProperty Name="Don_Gia" ColumnName="Don_Gia" />
+          <ScalarProperty Name="So_Ngay_Dao_Tao" ColumnName="So_Ngay_Dao_Tao" />
+          <ScalarProperty Name="So_Luong" ColumnName="So_Luong" />
+          <ScalarProperty Name="DVT" ColumnName="DVT" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="Loai" ColumnName="Loai" />
+          <ScalarProperty Name="Quyet_Toan_ID" ColumnName="Quyet_Toan_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_ThanhToan">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_ThanhToan">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_ThanhToan">
+          <ScalarProperty Name="Ngay_Duyet" ColumnName="Ngay_Duyet" />
+          <ScalarProperty Name="Nguoi_Duyet" ColumnName="Nguoi_Duyet" />
+          <ScalarProperty Name="Trang_Thai" ColumnName="Trang_Thai" />
+          <ScalarProperty Name="Ngay_Sua" ColumnName="Ngay_Sua" />
+          <ScalarProperty Name="Ngay_Tao" ColumnName="Ngay_Tao" />
+          <ScalarProperty Name="Nguoi_Tao" ColumnName="Nguoi_Tao" />
+          <ScalarProperty Name="Ngay_Thanh_Toan" ColumnName="Ngay_Thanh_Toan" />
+          <ScalarProperty Name="LyDo" ColumnName="LyDo" />
+          <ScalarProperty Name="Khoa_Hoc_ID" ColumnName="Khoa_Hoc_ID" />
+          <ScalarProperty Name="QuyetToan_ID" ColumnName="QuyetToan_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_Khoa_Hoc_ThanhToan_Detail">
+      <EntityTypeMapping TypeName="MainProjectModel.A_Khoa_Hoc_ThanhToan_Detail">
+        <MappingFragment StoreEntitySet="A_Khoa_Hoc_ThanhToan_Detail">
+          <ScalarProperty Name="ID_QuyetToan_Detail" ColumnName="ID_QuyetToan_Detail" />
+          <ScalarProperty Name="ID_ThanhToan" ColumnName="ID_ThanhToan" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

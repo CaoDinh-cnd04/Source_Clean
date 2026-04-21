@@ -1,0 +1,16 @@
+# Build output
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Sensitive config (contains DB passwords, API keys)
+MainProject/Web.config
+
+# Temp & logs
+*.log
+*.tmp
+[Tt]emp/

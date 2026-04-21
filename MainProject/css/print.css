@@ -1,0 +1,70 @@
+@page
+{
+    font-size: 10px;
+    background: #FFF;
+    width: 100%;
+    height: 100%;
+    margin: 20px !important;
+    padding: 20px !important;
+    size:8.5in 11in landscape;
+    line-height: 0pt;
+}
+body
+{
+    font-size: 10px;
+    background: #FFF;
+    width: 100%;
+    height: 100%;
+    margin: 20px !important;
+    padding: 20px !important;
+    size:8.5in 11in landscape;
+    line-height: 0pt;
+}
+#divData
+{
+    padding: 0px !important;
+    margin: 0px !important;
+    line-height: 10pt ;
+}
+.button_Print
+{
+    display: none !important;
+}
+.landScape_page
+{
+    width: 100%;
+    height: 100%;
+    margin: 0% 0% 0% 0%;
+    padding: 0px !important;
+    filter: progid:DXImageTransform.Microsoft.BasicImage(Rotation=3);
+}
+
+table
+{
+    padding: 0px !important;
+    border-collapse: collapse !important;
+    width: 94% !important;
+    margin: 0px !important;
+}
+
+/*table*/
+table.infotable, table.infotable1
+{
+    padding: 0px !important;
+    border-collapse: collapse !important;
+    width: 94% !important;
+    margin: 0px !important;
+}
+.search_box
+{
+    width: 100% !important;
+    padding: 0px !important;
+    margin: 0px !important;
+}
+table.infotable th, table.infotable td, table.infotable1 th, table.infotable1 td
+{
+    padding: 0px 5px !important;
+    margin: 0px !important;
+    font-size: 8pt;
+    line-height: 10pt ;
+}

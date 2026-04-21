@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\MSBuild\\\\Current\\\\Bin\\\\MSBuild.exe\" \"d:\\\\Source_Clean\\\\App_Clean.sln\" /t:Build /p:Configuration=Debug /nologo /v:minimal)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\MSBuild\\\\Current\\\\Bin\\\\MSBuild.exe\" \"d:\\\\Source_Clean\\\\App_Clean.sln\" /t:Build /p:Configuration=Debug /nologo /v:minimal 2>&1)",
+      "Bash(sqlcmd -S \"LAPTOP-K91T0OHE\\\\SQLEXPRESS01\" -U sa -P sa2012 -d AppClean -Q \"EXEC p_TSEO_BaiViet_Rows @intPage=1, @intPageSize=10, @type=0, @status=0, @staff_id=0, @search_type=0, @strSearchText=N'', @seo_id=0, @id_keyword=0, @from_date=N'2000-01-01', @to_date=N'2099-12-31'\")"
+    ]
+  }
+}

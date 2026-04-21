@@ -1,0 +1,474 @@
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\MainProject.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\MainProject.pdb
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\Ionic.Utils.Zip.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\PhuocMinh.API.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\PQT.Controls.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\RadCalendar.Net2.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\RadChart.Net2.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\RadComboBox.Net2.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\UserManagement.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\Higuchi.Mail.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\RadInput.Net2.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\PhuocMinh.API.pdb
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\bin\UserManagement.pdb
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\obj\Debug\ResolveAssemblyReference.cache
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\obj\Debug\MainProject.dll
+D:\PhuocMinhCoLtd\SERVIER\SourceCode\MainProject\obj\Debug\MainProject.pdb
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\MainProject.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\MainProject.pdb
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\Ionic.Utils.Zip.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\PhuocMinh.API.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\PQT.Controls.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\RadCalendar.Net2.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\RadChart.Net2.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\RadComboBox.Net2.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\UserManagement.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\Higuchi.Mail.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\RadInput.Net2.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\PhuocMinh.API.pdb
+E:\ProjectColtd\Servier\SourceCode\MainProject\bin\UserManagement.pdb
+E:\ProjectColtd\Servier\SourceCode\MainProject\obj\Debug\ResolveAssemblyReference.cache
+E:\ProjectColtd\Servier\SourceCode\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+E:\ProjectColtd\Servier\SourceCode\MainProject\obj\Debug\MainProject.dll
+E:\ProjectColtd\Servier\SourceCode\MainProject\obj\Debug\MainProject.pdb
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\MainProject.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\MainProject.pdb
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\Ionic.Utils.Zip.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\PhuocMinh.API.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\PQT.Controls.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\RadCalendar.Net2.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\RadChart.Net2.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\RadComboBox.Net2.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\UserManagement.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\Higuchi.Mail.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\RadInput.Net2.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\PhuocMinh.API.pdb
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\bin\UserManagement.pdb
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\obj\Debug\ResolveAssemblyReference.cache
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\obj\Debug\MainProject.dll
+D:\TienPQ\Working\XVNET\PROJECTS\CUS\STMS_SERVIER\SOURCE\MainProject\obj\Debug\MainProject.pdb
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\MainProject.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\MainProject.pdb
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\Ionic.Utils.Zip.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\PhuocMinh.API.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\PQT.Controls.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\RadCalendar.Net2.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\RadChart.Net2.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\RadComboBox.Net2.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\UserManagement.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\Higuchi.Mail.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\RadInput.Net2.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\PhuocMinh.API.pdb
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\UserManagement.pdb
+D:\PROJECT\STMS_SERVIER\Source\MainProject\obj\Debug\MainProject.csprojResolveAssemblyReference.cache
+D:\PROJECT\STMS_SERVIER\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\PROJECT\STMS_SERVIER\Source\MainProject\obj\Debug\MainProject.dll
+D:\PROJECT\STMS_SERVIER\Source\MainProject\obj\Debug\MainProject.pdb
+D:\PROJECT\STMS_SERVIER\Source\MainProject\bin\AjaxControlToolkit.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\MainProject.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\MainProject.pdb
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\AjaxControlToolkit.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\Ionic.Utils.Zip.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\PQT.Controls.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\RadCalendar.Net2.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\RadChart.Net2.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\RadComboBox.Net2.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\UserManagement.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\Higuchi.Mail.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\RadInput.Net2.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\UserManagement.pdb
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\obj\Debug\MainProject.csprojResolveAssemblyReference.cache
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\obj\Debug\MainProject.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\obj\Debug\MainProject.pdb
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\PQT.API.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\PQT.API.pdb
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\PQT.Common.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\PQT.Common.pdb
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\ForumMng.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\ForumMng.pdb
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\PQT.API.DataDefine.dll
+D:\PROJECT\SERVIER\MarketIntelligence\SOURCE_CODE\MainProject\bin\itextsharp.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\obj\Debug\MainProject.csprojResolveAssemblyReference.cache
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\obj\Debug\MainProject.pdb
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\MainProject.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\MainProject.pdb
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\AjaxControlToolkit.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\Ionic.Utils.Zip.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\itextsharp.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\PQT.API.DataDefine.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\PQT.API.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\PQT.Common.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\PQT.Controls.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\RadCalendar.Net2.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\RadChart.Net2.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\RadComboBox.Net2.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\UserManagement.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\Higuchi.Mail.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\RadInput.Net2.dll
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\PQT.API.pdb
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\PQT.Common.pdb
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\bin\UserManagement.pdb
+D:\PROJECT\SERVIER\iSmart_KPI\SOURCE_CODE\MainProject\obj\Debug\MainProject.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\MainProject.dll.config
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\MainProject.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\MainProject.pdb
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\AjaxControlToolkit.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\Ionic.Utils.Zip.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\itextsharp.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\PQT.API.DataDefine.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\PQT.API.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\PQT.Common.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\PQT.Controls.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\RadCalendar.Net2.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\RadChart.Net2.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\RadComboBox.Net2.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\UserManagement.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\Higuchi.Mail.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\RadInput.Net2.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\PQT.API.pdb
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\PQT.Common.pdb
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\bin\UserManagement.pdb
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\obj\Debug\MainProject.csprojResolveAssemblyReference.cache
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\obj\Debug\MainProject.dll
+d:\XVNET\PROJECTS\SERVIER\KPI\Source\MainProject\obj\Debug\MainProject.pdb
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\MainProject.dll.config
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\MainProject.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\MainProject.pdb
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\AjaxControlToolkit.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\Ionic.Utils.Zip.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\itextsharp.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\PQT.API.DataDefine.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\PQT.API.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\PQT.Common.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\PQT.Controls.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\RadCalendar.Net2.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\RadChart.Net2.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\RadComboBox.Net2.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\UserManagement.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\Higuchi.Mail.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\RadInput.Net2.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\PQT.API.pdb
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\PQT.Common.pdb
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\UserManagement.pdb
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\obj\Debug\MainProject.csprojResolveAssemblyReference.cache
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\obj\Debug\MainProject.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\obj\Debug\MainProject.pdb
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\EntityFramework.dll
+D:\XVNET\PROJECTS\INTERNAL\XMS_XVNET\Source\MainProject\bin\EntityFramework.xml
+D:\XVNET\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.csprojResolveAssemblyReference.cache
+D:\XVNET\PROJECTS\PMS\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\MainProject.dll.config
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\MainProject.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\MainProject.pdb
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\AjaxControlToolkit.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\EntityFramework.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\Ionic.Utils.Zip.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\itextsharp.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\PQT.API.DataDefine.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\PQT.API.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\PQT.Common.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\PQT.Controls.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\RadCalendar.Net2.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\RadChart.Net2.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\RadComboBox.Net2.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\UserManagement.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\Higuchi.Mail.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\RadInput.Net2.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\PQT.API.pdb
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\PQT.Common.pdb
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\UserManagement.pdb
+D:\XVNET\PROJECTS\PMS\Source\MainProject\bin\EntityFramework.xml
+D:\XVNET\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.dll
+D:\XVNET\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.pdb
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.csprojResolveAssemblyReference.cache
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.pdb
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\MainProject.dll.config
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\MainProject.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\MainProject.pdb
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\AjaxControlToolkit.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\EntityFramework.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\Ionic.Utils.Zip.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\itextsharp.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\PQT.API.DataDefine.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\PQT.API.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\PQT.Common.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\PQT.Controls.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\RadCalendar.Net2.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\RadChart.Net2.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\RadComboBox.Net2.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\UserManagement.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\Higuchi.Mail.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\RadInput.Net2.dll
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\PQT.API.pdb
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\PQT.Common.pdb
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\UserManagement.pdb
+d:\GoogleDrive\PROJECTS\PMS\Source\MainProject\bin\EntityFramework.xml
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\MainProject.dll.config
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\MainProject.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\MainProject.pdb
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\AjaxControlToolkit.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\EntityFramework.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\Ionic.Utils.Zip.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\itextsharp.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\PQT.API.DataDefine.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\PQT.API.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\PQT.Common.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\PQT.Controls.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\RadCalendar.Net2.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\RadChart.Net2.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\RadComboBox.Net2.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\UserManagement.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\Higuchi.Mail.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\RadInput.Net2.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\PQT.API.pdb
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\PQT.Common.pdb
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\UserManagement.pdb
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\bin\EntityFramework.xml
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.csprojResolveAssemblyReference.cache
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.dll
+D:\GOOGLE DRIVE\PROJECTS\PMS\Source\MainProject\obj\Debug\MainProject.pdb
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\MainProject.dll.config
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\MainProject.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\MainProject.pdb
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\AjaxControlToolkit.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\EntityFramework.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\Ionic.Utils.Zip.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\itextsharp.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.API.DataDefine.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.API.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.Common.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.Controls.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\RadCalendar.Net2.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\RadChart.Net2.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\RadComboBox.Net2.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\UserManagement.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\Higuchi.Mail.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\RadInput.Net2.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.API.pdb
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.Common.pdb
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\UserManagement.pdb
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\EntityFramework.xml
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.dll
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.pdb
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\bin\UserManagement.dll.config
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.csproj.AssemblyReference.cache
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.csproj.CoreCompileInputs.cache
+D:\GoogleDrive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProj.90D20194.Up2Date
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\MainProject.dll.config
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\MainProject.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\MainProject.pdb
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\AjaxControlToolkit.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\EntityFramework.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\Ionic.Utils.Zip.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\itextsharp.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.API.DataDefine.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.API.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.Common.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.Controls.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\RadCalendar.Net2.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\RadChart.Net2.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\RadComboBox.Net2.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\UserManagement.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\Higuchi.Mail.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\RadInput.Net2.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.API.pdb
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\PQT.Common.pdb
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\UserManagement.pdb
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\UserManagement.dll.config
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\bin\EntityFramework.xml
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.csproj.AssemblyReference.cache
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.csproj.CoreCompileInputs.cache
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProj.90D20194.Up2Date
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.dll
+D:\GoogleDrive\My Drive\PROJECTS\OTHER\PMS\Source\MainProject\obj\Debug\MainProject.pdb
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\MainProject.dll.config
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\MainProject.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\MainProject.pdb
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\AjaxControlToolkit.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\EntityFramework.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\Ionic.Utils.Zip.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\itextsharp.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.API.DataDefine.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.API.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.Common.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.Controls.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\RadCalendar.Net2.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\RadChart.Net2.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\RadComboBox.Net2.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\UserManagement.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\Higuchi.Mail.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\RadInput.Net2.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.API.pdb
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.Common.pdb
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\UserManagement.pdb
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\UserManagement.dll.config
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\EntityFramework.xml
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.csproj.AssemblyReference.cache
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.csproj.CoreCompileInputs.cache
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProj.90D20194.Up2Date
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.pdb
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\DocumentFormat.OpenXml.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\DocumentFormat.OpenXml.Framework.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\DocumentFormat.OpenXml.xml
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\DocumentFormat.OpenXml.Framework.xml
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\OpenXmlPowerTools.dll
+D:\Dropbox\ChuaVanPhuc_APP\Source\MainProject\bin\System.Management.Automation.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.csproj.AssemblyReference.cache
+D:\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.csproj.CoreCompileInputs.cache
+D:\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProject.pdb
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\MainProject.dll.config
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\MainProject.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\MainProject.pdb
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\AjaxControlToolkit.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\DocumentFormat.OpenXml.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\DocumentFormat.OpenXml.Framework.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\EntityFramework.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\HtmlAgilityPack.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\Ionic.Utils.Zip.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\itextsharp.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\Microsoft.Web.Administration.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\Microsoft.Win32.Registry.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\OpenXmlPowerTools.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.API.DataDefine.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.API.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.Common.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.Controls.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\RadCalendar.Net2.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\RadChart.Net2.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\RadComboBox.Net2.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\System.Diagnostics.DiagnosticSource.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\System.Management.Automation.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\System.Reflection.TypeExtensions.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\System.Security.Principal.Windows.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\System.ServiceProcess.ServiceController.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\UserManagement.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\Higuchi.Mail.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\RadInput.Net2.dll
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.API.pdb
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\PQT.Common.pdb
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\DocumentFormat.OpenXml.xml
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\DocumentFormat.OpenXml.Framework.xml
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\EntityFramework.xml
+D:\ChuaVanPhuc_APP\Source\MainProject\bin\System.Diagnostics.DiagnosticSource.xml
+D:\ChuaVanPhuc_APP\Source\MainProject\obj\Debug\MainProj.90D20194.Up2Date
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\MainProject.dll.config
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\MainProject.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\MainProject.pdb
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\AjaxControlToolkit.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\DocumentFormat.OpenXml.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\DocumentFormat.OpenXml.Framework.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\EntityFramework.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\FredCK.FCKeditorV2.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\HtmlAgilityPack.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\Ionic.Utils.Zip.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\itextsharp.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\Microsoft.Web.Administration.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\Microsoft.Win32.Registry.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\OpenXmlPowerTools.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\PQT.API.DataDefine.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\PQT.API.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\PQT.Common.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\PQT.Controls.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\RadCalendar.Net2.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\RadChart.Net2.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\RadComboBox.Net2.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\System.Diagnostics.DiagnosticSource.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\System.Management.Automation.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\System.Reflection.TypeExtensions.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\System.Security.Principal.Windows.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\System.ServiceProcess.ServiceController.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\UserManagement.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\Higuchi.Mail.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\RadInput.Net2.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\DocumentFormat.OpenXml.xml
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\DocumentFormat.OpenXml.Framework.xml
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\EntityFramework.xml
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\bin\System.Diagnostics.DiagnosticSource.xml
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\obj\Debug\MainProject.csproj.AssemblyReference.cache
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\obj\Debug\MainProject.csproj.CoreCompileInputs.cache
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\obj\Debug\MainProj.90D20194.Up2Date
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\obj\Debug\MainProject.dll
+D:\ChuaVanPhuc_APP\Source_Clean\MainProject\obj\Debug\MainProject.pdb
+d:\Source_Clean\MainProject\obj\Debug\MainProject.csproj.AssemblyReference.cache
+d:\Source_Clean\MainProject\obj\Debug\Interop.Microsoft.Office.Core.dll
+d:\Source_Clean\MainProject\obj\Debug\MainProject.csproj.ResolveComReference.cache
+d:\Source_Clean\MainProject\obj\Debug\MainProject.csproj.CoreCompileInputs.cache
+d:\Source_Clean\MainProject\obj\Debug\MainProject.dll
+d:\Source_Clean\MainProject\obj\Debug\MainProject.pdb
+d:\Source_Clean\MainProject\bin\MainProject.dll.config
+d:\Source_Clean\MainProject\bin\MainProject.dll
+d:\Source_Clean\MainProject\bin\MainProject.pdb
+d:\Source_Clean\MainProject\bin\AjaxControlToolkit.dll
+d:\Source_Clean\MainProject\bin\DocumentFormat.OpenXml.dll
+d:\Source_Clean\MainProject\bin\DocumentFormat.OpenXml.Framework.dll
+d:\Source_Clean\MainProject\bin\EntityFramework.dll
+d:\Source_Clean\MainProject\bin\FredCK.FCKeditorV2.dll
+d:\Source_Clean\MainProject\bin\HtmlAgilityPack.dll
+d:\Source_Clean\MainProject\bin\Ionic.Utils.Zip.dll
+d:\Source_Clean\MainProject\bin\itextsharp.dll
+d:\Source_Clean\MainProject\bin\Microsoft.Web.Administration.dll
+d:\Source_Clean\MainProject\bin\Microsoft.Win32.Registry.dll
+d:\Source_Clean\MainProject\bin\OpenXmlPowerTools.dll
+d:\Source_Clean\MainProject\bin\PQT.API.DataDefine.dll
+d:\Source_Clean\MainProject\bin\PQT.API.dll
+d:\Source_Clean\MainProject\bin\PQT.Common.dll
+d:\Source_Clean\MainProject\bin\PQT.Controls.dll
+d:\Source_Clean\MainProject\bin\RadCalendar.Net2.dll
+d:\Source_Clean\MainProject\bin\RadChart.Net2.dll
+d:\Source_Clean\MainProject\bin\RadComboBox.Net2.dll
+d:\Source_Clean\MainProject\bin\System.Diagnostics.DiagnosticSource.dll
+d:\Source_Clean\MainProject\bin\System.Management.Automation.dll
+d:\Source_Clean\MainProject\bin\System.Reflection.TypeExtensions.dll
+d:\Source_Clean\MainProject\bin\System.Security.Principal.Windows.dll
+d:\Source_Clean\MainProject\bin\System.ServiceProcess.ServiceController.dll
+d:\Source_Clean\MainProject\bin\UserManagement.dll
+d:\Source_Clean\MainProject\bin\Higuchi.Mail.dll
+d:\Source_Clean\MainProject\bin\RadInput.Net2.dll
+d:\Source_Clean\MainProject\bin\DocumentFormat.OpenXml.xml
+d:\Source_Clean\MainProject\bin\DocumentFormat.OpenXml.Framework.xml
+d:\Source_Clean\MainProject\bin\EntityFramework.xml
+d:\Source_Clean\MainProject\bin\System.Diagnostics.DiagnosticSource.xml
+d:\Source_Clean\MainProject\obj\Debug\MainProj.90D20194.Up2Date

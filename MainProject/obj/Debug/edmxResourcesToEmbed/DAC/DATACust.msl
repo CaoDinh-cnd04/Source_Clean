@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="chuavanphuc_appModelStoreContainer" CdmEntityContainer="AppCustEntities">
+    <EntitySetMapping Name="A_Vi_Tri_O">
+      <EntityTypeMapping TypeName="chuavanphuc_appModel.A_Vi_Tri_O">
+        <MappingFragment StoreEntitySet="A_Vi_Tri_O">
+          <ScalarProperty Name="Lau_ID" ColumnName="Lau_ID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="KhuVuc_ID" ColumnName="KhuVuc_ID" />
+          <ScalarProperty Name="Tang_ID" ColumnName="Tang_ID" />
+          <ScalarProperty Name="O_So" ColumnName="O_So" />
+          <ScalarProperty Name="Ma_O" ColumnName="Ma_O" />
+          <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+          <ScalarProperty Name="NguoiMat_ID" ColumnName="NguoiMat_ID" />
+          <ScalarProperty Name="Cust_ID" ColumnName="Cust_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="A_NguoiMat">
+      <EntityTypeMapping TypeName="chuavanphuc_appModel.A_NguoiMat">
+        <MappingFragment StoreEntitySet="A_NguoiMat">
+          <ScalarProperty Name="Str3" ColumnName="Str3" />
+          <ScalarProperty Name="Str2" ColumnName="Str2" />
+          <ScalarProperty Name="Str1" ColumnName="Str1" />
+          <ScalarProperty Name="DiaChi" ColumnName="DiaChi" />
+          <ScalarProperty Name="PhapDanh" ColumnName="PhapDanh" />
+          <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+          <ScalarProperty Name="Ma_O" ColumnName="Ma_O" />
+          <ScalarProperty Name="HinhAnh" ColumnName="HinhAnh" />
+          <ScalarProperty Name="Ngay_Dat_ViTri" ColumnName="Ngay_Dat_ViTri" />
+          <ScalarProperty Name="Ngay_Mat" ColumnName="Ngay_Mat" />
+          <ScalarProperty Name="Ngay_Sinh" ColumnName="Ngay_Sinh" />
+          <ScalarProperty Name="Ngay_Tao" ColumnName="Ngay_Tao" />
+          <ScalarProperty Name="Nguoi_Tao" ColumnName="Nguoi_Tao" />
+          <ScalarProperty Name="GioiTinh" ColumnName="GioiTinh" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+          <ScalarProperty Name="Ten" ColumnName="Ten" />
+          <ScalarProperty Name="NguoiMat_ID" ColumnName="NguoiMat_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="XaPhuongs">
+      <EntityTypeMapping TypeName="chuavanphuc_appModel.XaPhuong">
+        <MappingFragment StoreEntitySet="XaPhuong">
+          <ScalarProperty Name="Ten_Tinh_TP" ColumnName="Ten_Tinh_TP" />
+          <ScalarProperty Name="ID_Tinh_TP" ColumnName="ID_Tinh_TP" />
+          <ScalarProperty Name="Nghi_Quyet" ColumnName="Nghi_Quyet" />
+          <ScalarProperty Name="Cap" ColumnName="Cap" />
+          <ScalarProperty Name="Ten_Phuong" ColumnName="Ten_Phuong" />
+          <ScalarProperty Name="ID_Phuong" ColumnName="ID_Phuong" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

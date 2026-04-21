@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="chuavanphuc_appModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <EntityType Name="A_NguoiMat">
+    <Key>
+      <PropertyRef Name="NguoiMat_ID" />
+    </Key>
+    <Property Name="NguoiMat_ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="150" />
+    <Property Name="CustomerID" Type="bigint" Nullable="false" />
+    <Property Name="GioiTinh" Type="int" />
+    <Property Name="Nguoi_Tao" Type="int" Nullable="false" />
+    <Property Name="Ngay_Tao" Type="datetime" Nullable="false" />
+    <Property Name="Ngay_Sinh" Type="datetime" />
+    <Property Name="Ngay_Mat" Type="datetime" />
+    <Property Name="Ngay_Dat_ViTri" Type="datetime" />
+    <Property Name="HinhAnh" Type="bigint" />
+    <Property Name="Ma_O" Type="nvarchar" MaxLength="150" />
+    <Property Name="TrangThai" Type="int" />
+    <Property Name="PhapDanh" Type="nvarchar" MaxLength="250" />
+    <Property Name="DiaChi" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str1" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str2" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str3" Type="nvarchar" MaxLength="250" />
+  </EntityType>
+  <EntityType Name="A_Vi_Tri_O">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Lau_ID" Type="int" />
+    <Property Name="KhuVuc_ID" Type="nvarchar" MaxLength="50" />
+    <Property Name="Tang_ID" Type="int" />
+    <Property Name="O_So" Type="int" />
+    <Property Name="Ma_O" Type="nvarchar" MaxLength="50" />
+    <Property Name="TrangThai" Type="int" />
+    <Property Name="NguoiMat_ID" Type="int" />
+    <Property Name="Cust_ID" Type="bigint" />
+  </EntityType>
+  <EntityType Name="XaPhuong">
+    <Key>
+      <PropertyRef Name="ID_Phuong" />
+    </Key>
+    <Property Name="ID_Phuong" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="Ten_Phuong" Type="nvarchar" MaxLength="255" />
+    <Property Name="Cap" Type="nvarchar" MaxLength="255" />
+    <Property Name="Nghi_Quyet" Type="nvarchar" MaxLength="255" />
+    <Property Name="ID_Tinh_TP" Type="nvarchar" MaxLength="255" />
+    <Property Name="Ten_Tinh_TP" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityContainer Name="chuavanphuc_appModelStoreContainer">
+    <EntitySet Name="A_NguoiMat" EntityType="Self.A_NguoiMat" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="A_Vi_Tri_O" EntityType="Self.A_Vi_Tri_O" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="XaPhuong" EntityType="Self.XaPhuong" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>

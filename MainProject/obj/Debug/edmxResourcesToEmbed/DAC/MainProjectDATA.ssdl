@@ -1,0 +1,656 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="SERVIERModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <EntityType Name="A_ChuongTrinh">
+    <Key>
+      <PropertyRef Name="Chuong_Trinh_ID" />
+    </Key>
+    <Property Name="Chuong_Trinh_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Bo_Chuong_Trinh" Type="nvarchar" MaxLength="150" />
+    <Property Name="Ten_Chuong_Trinh" Type="nvarchar" MaxLength="150" />
+    <Property Name="Ten_Tieng_Anh" Type="nvarchar" MaxLength="150" />
+    <Property Name="Ten_Viet_Tat" Type="nvarchar" MaxLength="150" />
+    <Property Name="Sort_Order" Type="int" Nullable="false" />
+    <Property Name="Create_Date" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="A_Giang_Vien">
+    <Key>
+      <PropertyRef Name="Giang_Vien_ID" />
+    </Key>
+    <Property Name="Giang_Vien_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="150" />
+    <Property Name="Dien_Thoai" Type="nvarchar" MaxLength="20" />
+    <Property Name="CMND" Type="nvarchar" MaxLength="20" />
+    <Property Name="Tai_Khoan_Bank" Type="nvarchar" MaxLength="150" />
+    <Property Name="Create_Date" Type="datetime" />
+    <Property Name="NganHang" Type="nvarchar" MaxLength="150" />
+    <Property Name="ChiNhanh" Type="nvarchar" MaxLength="150" />
+  </EntityType>
+  <EntityType Name="A_HocVien">
+    <Key>
+      <PropertyRef Name="Hoc_Vien_ID" />
+    </Key>
+    <Property Name="Hoc_Vien_ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="150" />
+    <Property Name="Chuc_Vu" Type="int" Nullable="false" />
+    <Property Name="Di_Dong" Type="nvarchar" MaxLength="150" />
+    <Property Name="Email" Type="nvarchar" MaxLength="150" />
+    <Property Name="Nguoi_Tao" Type="int" Nullable="false" />
+    <Property Name="CustomerID" Type="bigint" Nullable="false" />
+    <Property Name="Create_Date" Type="datetime" Nullable="false" />
+    <Property Name="Email2" Type="nvarchar" MaxLength="150" />
+    <Property Name="Birthday" Type="datetime" />
+    <Property Name="Gender" Type="int" />
+    <Property Name="Birthday_Year" Type="int" />
+    <Property Name="Birthday_Month" Type="int" />
+    <Property Name="Birthday_Day" Type="int" />
+  </EntityType>
+  <EntityType Name="A_Khoa_Hoc">
+    <Key>
+      <PropertyRef Name="Khoa_Hoc_ID" />
+    </Key>
+    <Property Name="Khoa_Hoc_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Loai" Type="int" Nullable="false" />
+    <Property Name="Ten_Chuong_Trinh" Type="nvarchar" MaxLength="250" />
+    <Property Name="Ten_Viet_Tat" Type="nvarchar" MaxLength="50" />
+    <Property Name="Thoi_Gian_P" Type="nvarchar" MaxLength="50" />
+    <Property Name="Ngay_Khai_Giang" Type="datetime" Nullable="false" />
+    <Property Name="Ngay_Ket_Thuc" Type="datetime" />
+    <Property Name="Ma_Khoa_Hoc" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Tinh_Trang" Type="int" Nullable="false" />
+    <Property Name="Thoi_Luong" Type="nvarchar" MaxLength="50" />
+    <Property Name="Thoi_Gian_Hoc_I" Type="nvarchar" MaxLength="50" />
+    <Property Name="Dia_Diem_Hoc_I" Type="nvarchar" MaxLength="150" />
+    <Property Name="Thoi_Luong_Ho_Tro_I" Type="nvarchar" MaxLength="5" />
+    <Property Name="Dia_Chi_Hoc_I" Type="nvarchar" MaxLength="150" />
+    <Property Name="Gia_Tri" Type="decimal" Precision="18" Scale="2" Nullable="false" />
+    <Property Name="Gia_Tri_Uu_Dai_P" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P1" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P2" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P3" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Nguoi_Tao" Type="int" Nullable="false" />
+    <Property Name="Nguoi_Sua" Type="int" Nullable="false" />
+    <Property Name="Create_Date" Type="datetime" Nullable="false" />
+    <Property Name="Update_Date" Type="datetime" Nullable="false" />
+    <Property Name="Ghi_chu" Type="nvarchar" MaxLength="150" />
+    <Property Name="Tong_Ket_Danh_Gia_HV" Type="nvarchar" MaxLength="150" />
+    <Property Name="Gia_Tri_Dac_Biet_P4" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P5" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P6" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P7" Type="decimal" Precision="18" Scale="2" />
+  </EntityType>
+  <EntityType Name="A_NguoiMat">
+    <Key>
+      <PropertyRef Name="NguoiMat_ID" />
+    </Key>
+    <Property Name="NguoiMat_ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="150" />
+    <Property Name="CustomerID" Type="bigint" Nullable="false" />
+    <Property Name="GioiTinh" Type="int" />
+    <Property Name="Nguoi_Tao" Type="int" Nullable="false" />
+    <Property Name="Ngay_Tao" Type="datetime" Nullable="false" />
+    <Property Name="Ngay_Sinh" Type="datetime" />
+    <Property Name="Ngay_Mat" Type="datetime" />
+    <Property Name="Ngay_Dat_ViTri" Type="datetime" />
+    <Property Name="HinhAnh" Type="bigint" />
+    <Property Name="Ma_O" Type="nvarchar" MaxLength="150" />
+    <Property Name="TrangThai" Type="int" />
+    <Property Name="PhapDanh" Type="nvarchar" MaxLength="250" />
+    <Property Name="DiaChi" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str1" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str2" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str3" Type="nvarchar" MaxLength="250" />
+  </EntityType>
+  <EntityType Name="A_Vi_Tri_O">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Lau_ID" Type="int" />
+    <Property Name="KhuVuc_ID" Type="nvarchar" MaxLength="50" />
+    <Property Name="Tang_ID" Type="int" />
+    <Property Name="O_So" Type="int" />
+    <Property Name="Ma_O" Type="nvarchar" MaxLength="50" />
+    <Property Name="TrangThai" Type="int" />
+    <Property Name="NguoiMat_ID" Type="int" />
+    <Property Name="Cust_ID" Type="bigint" />
+  </EntityType>
+  <EntityType Name="TArea">
+    <Key>
+      <PropertyRef Name="AreaID" />
+    </Key>
+    <Property Name="AreaID" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="AreaName" Type="nvarchar" MaxLength="100" />
+    <Property Name="Info" Type="nvarchar" MaxLength="250" />
+    <Property Name="RegionID" Type="int" />
+    <Property Name="SortOrder" Type="int" />
+    <Property Name="Status" Type="int" />
+  </EntityType>
+  <EntityType Name="TBaseCode">
+    <Key>
+      <PropertyRef Name="BaseID" />
+    </Key>
+    <Property Name="BaseID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="GroupID" Type="int" />
+    <Property Name="Name" Type="nvarchar" MaxLength="100" />
+    <Property Name="SortOrder" Type="nchar" MaxLength="10" />
+    <Property Name="Option1" Type="nvarchar" MaxLength="250" />
+    <Property Name="Option2" Type="nvarchar" MaxLength="250" />
+    <Property Name="Option3" Type="nvarchar" MaxLength="250" />
+  </EntityType>
+  <EntityType Name="TCommon">
+    <Key>
+      <PropertyRef Name="ID" />
+      <PropertyRef Name="Group" />
+    </Key>
+    <Property Name="ID" Type="int" Nullable="false" />
+    <Property Name="Group" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="150" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TCommonFile">
+    <Key>
+      <PropertyRef Name="CommonFileID" />
+    </Key>
+    <Property Name="CommonFileID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RealFileName" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="ServerFileName" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="ServerFilePath" Type="nvarchar" MaxLength="1000" />
+    <Property Name="FileSize" Type="int" Nullable="false" />
+    <Property Name="MimeType" Type="varchar" MaxLength="20" />
+    <Property Name="RegDate" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TConfig">
+    <Key>
+      <PropertyRef Name="ConfigID" />
+    </Key>
+    <Property Name="ConfigID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ConfigName" Type="nvarchar" MaxLength="150" />
+    <Property Name="ConfigValue" Type="nvarchar" MaxLength="550" />
+    <Property Name="ConfigType" Type="nvarchar" MaxLength="150" />
+  </EntityType>
+  <EntityType Name="TContract">
+    <Key>
+      <PropertyRef Name="ContractID" />
+    </Key>
+    <Property Name="ContractID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CustomerID" Type="bigint" />
+    <Property Name="ContractCode" Type="nvarchar" MaxLength="50" />
+    <Property Name="ContactTypeID" Type="int" />
+    <Property Name="ValueBefTax" Type="decimal" Precision="18" Scale="4" />
+    <Property Name="VAT" Type="int" />
+    <Property Name="Total" Type="decimal" Precision="18" Scale="4" />
+    <Property Name="ValueNextYear" Type="decimal" Precision="18" Scale="4" />
+    <Property Name="SignDate" Type="datetime" />
+    <Property Name="BeginDate" Type="datetime" />
+    <Property Name="Day_Demo" Type="int" />
+    <Property Name="Days" Type="decimal" Precision="9" Scale="1" />
+    <Property Name="Is_Appendix" Type="bit" />
+    <Property Name="EndDate" Type="datetime" />
+    <Property Name="PaymentPersen" Type="nvarchar" MaxLength="150" />
+    <Property Name="Note" Type="nvarchar" MaxLength="250" />
+    <Property Name="Status" Type="int" />
+    <Property Name="UserID" Type="int" />
+    <Property Name="Create_Date" Type="datetime" />
+    <Property Name="FileID" Type="nvarchar" MaxLength="50" />
+    <Property Name="Is_Individual" Type="bit" />
+    <Property Name="Domain" Type="nvarchar" MaxLength="250" />
+    <Property Name="ParentID" Type="bigint" />
+    <Property Name="Is_Renew" Type="bit" />
+    <Property Name="Create_By" Type="int" />
+    <Property Name="Modify_Date" Type="datetime" />
+    <Property Name="Modify_ID" Type="int" />
+    <Property Name="Hosting_Package" Type="nvarchar" MaxLength="50" />
+    <Property Name="Option_1" Type="nvarchar" MaxLength="50" />
+    <Property Name="Option_2" Type="nvarchar" MaxLength="50" />
+    <Property Name="Option_3" Type="nvarchar" MaxLength="50" />
+    <Property Name="Option_4" Type="nvarchar" MaxLength="50" />
+    <Property Name="Expire_Date" Type="datetime" />
+    <Property Name="Renew_Date" Type="datetime" />
+    <Property Name="Renew_Value" Type="decimal" Precision="18" Scale="4" />
+    <Property Name="Renew_Value_Host" Type="decimal" Precision="18" Scale="4" />
+    <Property Name="Renew_Continue" Type="bit" />
+    <Property Name="Renew_Note" Type="nvarchar" MaxLength="500" />
+    <Property Name="Renew_Email_Subject" Type="nvarchar" MaxLength="500" />
+    <Property Name="Renew_Email_Content" Type="ntext" />
+    <Property Name="Renew_Email_Send_Date" Type="datetime" />
+    <Property Name="Value1" Type="decimal" Precision="18" Scale="4" />
+    <Property Name="Value2" Type="decimal" Precision="18" Scale="4" />
+    <Property Name="Value3" Type="decimal" Precision="18" Scale="4" />
+    <Property Name="Value4" Type="decimal" Precision="18" Scale="4" />
+  </EntityType>
+  <EntityType Name="TContractType">
+    <Key>
+      <PropertyRef Name="Contract_Type_ID" />
+    </Key>
+    <Property Name="Contract_Type_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Contract_Type_Name" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Sort_Order" Type="int" Nullable="false" />
+    <Property Name="Option_1" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Option_2" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TCustomer">
+    <Key>
+      <PropertyRef Name="CustomerID" />
+    </Key>
+    <Property Name="CustomerID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CustomerCode" Type="nvarchar" MaxLength="150" />
+    <Property Name="CustomerName" Type="nvarchar" MaxLength="250" />
+    <Property Name="Nguoi_Dai_Dien" Type="nvarchar" MaxLength="150" />
+    <Property Name="NDD_Chuc_Vu" Type="int" />
+    <Property Name="NDD_Phong_Ban" Type="int" />
+    <Property Name="NDD_Gioi_Tinh" Type="int" />
+    <Property Name="Address1" Type="nvarchar" MaxLength="250" />
+    <Property Name="Address2" Type="nvarchar" MaxLength="250" />
+    <Property Name="ContactName" Type="nvarchar" MaxLength="150" />
+    <Property Name="ContactEmail" Type="nvarchar" MaxLength="150" />
+    <Property Name="ContactPhone" Type="nvarchar" MaxLength="150" />
+    <Property Name="TaxCode" Type="nvarchar" MaxLength="150" />
+    <Property Name="Cap_Ngay_Tai" Type="nvarchar" MaxLength="250" />
+    <Property Name="Phone" Type="nvarchar" MaxLength="150" />
+    <Property Name="Tel" Type="nvarchar" MaxLength="150" />
+    <Property Name="Fax" Type="nvarchar" MaxLength="50" />
+    <Property Name="Status" Type="int" />
+    <Property Name="CustomerTypeID" Type="int" />
+    <Property Name="Email" Type="nvarchar" MaxLength="150" />
+    <Property Name="RegDate" Type="datetime" />
+    <Property Name="Reg_ID" Type="int" />
+    <Property Name="AreaID" Type="int" />
+    <Property Name="TerID" Type="int" />
+    <Property Name="SubTerID" Type="int" />
+    <Property Name="CustomerSourceID" Type="int" />
+    <Property Name="Note" Type="nvarchar" MaxLength="1000" />
+    <Property Name="BankCode" Type="nvarchar" MaxLength="100" />
+    <Property Name="Bank" Type="nvarchar" MaxLength="150" />
+    <Property Name="BankOwner" Type="nvarchar" MaxLength="150" />
+    <Property Name="CustomerSource" Type="nvarchar" MaxLength="150" />
+    <Property Name="Modify_Date" Type="datetime" />
+    <Property Name="Modify_ID" Type="int" />
+    <Property Name="RegionID" Type="int" Nullable="false" />
+    <Property Name="Nganh_Nghe" Type="nvarchar" MaxLength="150" />
+    <Property Name="Qui_Mo" Type="nvarchar" MaxLength="150" />
+    <Property Name="Loai_Hinh_ID" Type="int" />
+    <Property Name="Linh_Vuc_ID" Type="int" />
+    <Property Name="Staff_ID" Type="int" Nullable="false" />
+    <Property Name="Tiem_Nang_ID" Type="int" Nullable="false" />
+    <Property Name="KH_Cong_Ty" Type="bit" Nullable="false" />
+    <Property Name="Total_Contract" Type="decimal" Precision="18" Scale="2" Nullable="false" />
+    <Property Name="Total_Payment" Type="decimal" Precision="18" Scale="2" Nullable="false" />
+    <Property Name="Chuong_Trinh_Quan_Tam" Type="nvarchar" MaxLength="500" />
+    <Property Name="Noi_Dung_Trao_Doi_Tmp" Type="nvarchar" MaxLength="500" />
+    <Property Name="Ket_Qua_Tmp" Type="nvarchar" MaxLength="150" />
+    <Property Name="Ke_Hoach_Tmp" Type="nvarchar" MaxLength="150" />
+    <Property Name="Last_Update_Tmp" Type="datetime" />
+    <Property Name="Login_UserName" Type="nvarchar" MaxLength="50" />
+    <Property Name="Login_Password" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TCustomer_NguoiLienLac">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CustomerID" Type="bigint" Nullable="false" />
+    <Property Name="Ten" Type="nvarchar" MaxLength="150" />
+    <Property Name="Di_Dong" Type="nvarchar" MaxLength="150" />
+    <Property Name="Email" Type="nvarchar" MaxLength="150" />
+    <Property Name="Chuc_Vu" Type="int" Nullable="false" />
+    <Property Name="Trang_Thai" Type="int" Nullable="false" />
+    <Property Name="Mo_Ta" Type="nvarchar" MaxLength="150" />
+    <Property Name="Phong_Ban" Type="int" Nullable="false" />
+    <Property Name="Create_Date" Type="datetime" Nullable="false" />
+    <Property Name="Di_Dong2" Type="nvarchar" MaxLength="150" />
+    <Property Name="Email2" Type="nvarchar" MaxLength="150" />
+    <Property Name="TinhCach" Type="nvarchar" MaxLength="150" />
+    <Property Name="Gioi_Tinh" Type="int" />
+  </EntityType>
+  <EntityType Name="TCustomer_NhatKyLamViec">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CustomerID" Type="bigint" Nullable="false" />
+    <Property Name="Ngay" Type="datetime" Nullable="false" />
+    <Property Name="Create_Date" Type="datetime" Nullable="false" />
+    <Property Name="Noi_Dung_Trao_Doi" Type="nvarchar(max)" />
+    <Property Name="Ket_Qua" Type="nvarchar" MaxLength="1500" />
+    <Property Name="Ke_Hoach" Type="nvarchar" MaxLength="1500" />
+    <Property Name="ChuongTrinhQuanTam" Type="nvarchar" MaxLength="500" />
+    <Property Name="Loai_KH" Type="int" />
+    <Property Name="Nguoi_Tao" Type="int" />
+    <Property Name="Nguoi_Sua" Type="int" />
+    <Property Name="Ngay_Sua" Type="datetime" />
+  </EntityType>
+  <EntityType Name="TEmployee">
+    <Key>
+      <PropertyRef Name="EmpID" />
+    </Key>
+    <Property Name="EmpID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="EmpCode" Type="nvarchar" MaxLength="50" />
+    <Property Name="EmpName" Type="nvarchar" MaxLength="100" />
+    <Property Name="Image" Type="bigint" />
+    <Property Name="SocialCode" Type="bigint" />
+    <Property Name="BankAccount" Type="nvarchar" MaxLength="50" />
+    <Property Name="Tel" Type="nvarchar" MaxLength="50" />
+    <Property Name="Phone" Type="nvarchar" MaxLength="50" />
+    <Property Name="Address1" Type="nvarchar" MaxLength="250" />
+    <Property Name="Address2" Type="nvarchar" MaxLength="250" />
+    <Property Name="TeamID" Type="int" />
+    <Property Name="InputingDate" Type="datetime" />
+    <Property Name="JobTitleID" Type="int" />
+    <Property Name="Status" Type="int" />
+  </EntityType>
+  <EntityType Name="TGroupBaseCode">
+    <Key>
+      <PropertyRef Name="GroupID" />
+    </Key>
+    <Property Name="GroupID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="50" />
+    <Property Name="ParentID" Type="int" />
+    <Property Name="SortOrder" Type="int" />
+    <Property Name="KeyWord" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TJobTitle">
+    <Key>
+      <PropertyRef Name="JobTitleID" />
+    </Key>
+    <Property Name="JobTitleID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SortOrder" Type="int" />
+    <Property Name="JobTitleName" Type="nvarchar" MaxLength="250" />
+    <Property Name="ShortName" Type="nvarchar" MaxLength="250" />
+    <Property Name="Keyword" Type="nvarchar" MaxLength="250" />
+  </EntityType>
+  <EntityType Name="TLanguage">
+    <Key>
+      <PropertyRef Name="LanguageID" />
+    </Key>
+    <Property Name="LanguageID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="Code" Type="nvarchar" MaxLength="5" Nullable="false" />
+    <Property Name="Locale" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="Image" Type="bigint" />
+    <Property Name="Directory" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="FileName" Type="nvarchar" MaxLength="64" Nullable="false" />
+    <Property Name="SortOrder" Type="int" />
+    <Property Name="Status" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TProject">
+    <Key>
+      <PropertyRef Name="ProjectID" />
+    </Key>
+    <Property Name="ProjectID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="SortOrder" Type="int" Nullable="false" />
+    <Property Name="CustomerID" Type="int" />
+    <Property Name="RegDate" Type="datetime" />
+    <Property Name="StartDate" Type="datetime" />
+    <Property Name="EndDate" Type="datetime" />
+    <Property Name="ProjectTypeID" Type="int" Nullable="false" />
+    <Property Name="Domain" Type="nvarchar" MaxLength="250" />
+    <Property Name="WebsiteID" Type="int" />
+    <Property Name="Status" Type="int" Nullable="false" />
+    <Property Name="EmployeeID" Type="int" />
+    <Property Name="Note" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="TProject_SEO">
+    <Key>
+      <PropertyRef Name="ProjectID" />
+    </Key>
+    <Property Name="ProjectID" Type="int" Nullable="false" />
+    <Property Name="BaiViet" Type="int" />
+    <Property Name="TinDang" Type="int" />
+    <Property Name="BaiViet_Tuan" Type="int" />
+    <Property Name="TinDang_Tuan" Type="int" />
+    <Property Name="BaiViet_Thang" Type="int" />
+    <Property Name="TinDang_Thang" Type="int" />
+    <Property Name="User_TuVan_ID" Type="int" />
+    <Property Name="User_Content_ID" Type="int" />
+    <Property Name="User_Code_ID" Type="int" />
+    <Property Name="User_TinDang_ID" Type="int" />
+  </EntityType>
+  <EntityType Name="TRegion">
+    <Key>
+      <PropertyRef Name="RegionID" />
+    </Key>
+    <Property Name="RegionID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RegionName" Type="nvarchar" MaxLength="50" />
+    <Property Name="ParentID" Type="int" />
+    <Property Name="SortOrder" Type="int" />
+    <Property Name="Status" Type="int" />
+  </EntityType>
+  <EntityType Name="TReply">
+    <Key>
+      <PropertyRef Name="ID_Reply" />
+    </Key>
+    <Property Name="ID_Reply" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ref_ID" Type="bigint" Nullable="false" />
+    <Property Name="Ref_Type" Type="int" Nullable="false" />
+    <Property Name="Reg_ID" Type="int" Nullable="false" />
+    <Property Name="CreateDate" Type="datetime" Nullable="false" />
+    <Property Name="Status" Type="int" Nullable="false" />
+    <Property Name="Rating" Type="int" Nullable="false" />
+    <Property Name="AttachFileID" Type="bigint" />
+    <Property Name="StaffID" Type="int" />
+    <Property Name="Content" Type="ntext" />
+    <Property Name="Str1" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str2" Type="nvarchar" MaxLength="250" />
+    <Property Name="IP" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TSales">
+    <Key>
+      <PropertyRef Name="SaleID" />
+    </Key>
+    <Property Name="SaleID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="250" />
+    <Property Name="Sale_Type" Type="int" />
+    <Property Name="ContractID" Type="int" />
+    <Property Name="UserID" Type="int" />
+    <Property Name="CustomerID" Type="int" />
+    <Property Name="Value_Bef_VAT" Type="money" />
+    <Property Name="VAT" Type="int" />
+    <Property Name="Value" Type="money" />
+    <Property Name="Cashier_Date" Type="datetime" />
+    <Property Name="Note" Type="nvarchar" MaxLength="50" />
+    <Property Name="Create_Date" Type="datetime" />
+    <Property Name="Is_Renew" Type="bit" />
+    <Property Name="Option_1" Type="nvarchar" MaxLength="50" />
+    <Property Name="Option_2" Type="nvarchar" MaxLength="50" />
+    <Property Name="Option_3" Type="nvarchar" MaxLength="50" />
+    <Property Name="Option_4" Type="nvarchar" MaxLength="50" />
+    <Property Name="Option_5" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TSEO_BaiViet">
+    <Key>
+      <PropertyRef Name="ID_BaiViet" />
+    </Key>
+    <Property Name="ID_BaiViet" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ID_Keyword" Type="int" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="250" Nullable="false" />
+    <Property Name="MucLuc" Type="ntext" Nullable="false" />
+    <Property Name="Content" Type="ntext" Nullable="false" />
+    <Property Name="Status" Type="int" Nullable="false" />
+    <Property Name="StaffID" Type="int" />
+    <Property Name="Reg_ID" Type="int" Nullable="false" />
+    <Property Name="Modify_ID" Type="int" Nullable="false" />
+    <Property Name="Create_Date" Type="datetime" Nullable="false" />
+    <Property Name="Modify_Date" Type="datetime" Nullable="false" />
+    <Property Name="Est_Date" Type="datetime" />
+    <Property Name="Finish_Date" Type="datetime" />
+    <Property Name="Str1" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str2" Type="nvarchar" MaxLength="250" />
+    <Property Name="Link_Detail" Type="nvarchar" MaxLength="250" />
+    <Property Name="Ref_type" Type="int" />
+    <Property Name="Str3" Type="nvarchar" MaxLength="250" />
+    <Property Name="Int1" Type="int" />
+    <Property Name="Int2" Type="int" />
+    <Property Name="Int3" Type="int" />
+    <Property Name="MetaTitle" Type="nvarchar" MaxLength="70" />
+    <Property Name="MetaDescription" Type="nvarchar" MaxLength="300" />
+    <Property Name="Link_MetaTitle" Type="nvarchar" MaxLength="300" />
+    <Property Name="Link_MetaDescription" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="TSEO_Category_BaiViet">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CateID" Type="int" Nullable="false" />
+    <Property Name="ParentID" Type="int" Nullable="false" />
+    <Property Name="ProjectID" Type="int" Nullable="false" />
+    <Property Name="SortOrder" Type="int" Nullable="false" />
+    <Property Name="Status" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" />
+    <Property Name="Slug" Type="nvarchar" MaxLength="350" />
+    <Property Name="Type" Type="nvarchar" MaxLength="50" />
+    <Property Name="Str1" Type="nvarchar" MaxLength="350" />
+    <Property Name="Str2" Type="nvarchar" MaxLength="350" />
+    <Property Name="Str3" Type="nvarchar" MaxLength="350" />
+    <Property Name="Str4" Type="nvarchar" MaxLength="350" />
+    <Property Name="Int1" Type="int" />
+    <Property Name="Int2" Type="int" />
+    <Property Name="Int3" Type="int" />
+  </EntityType>
+  <EntityType Name="TSEO_GetContent">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Link" Type="nvarchar" MaxLength="300" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="300" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" />
+    <Property Name="ContentPage" Type="ntext" />
+    <Property Name="MetaTitle" Type="nvarchar" MaxLength="300" />
+    <Property Name="MetaDescription" Type="nvarchar" MaxLength="500" />
+    <Property Name="Heading" Type="nvarchar" MaxLength="4000" />
+    <Property Name="Image" Type="nvarchar" MaxLength="300" />
+    <Property Name="Str10" Type="nvarchar" MaxLength="300" />
+    <Property Name="Str11" Type="nvarchar" MaxLength="300" />
+    <Property Name="Str12" Type="nvarchar" MaxLength="300" />
+    <Property Name="Str13" Type="nvarchar" MaxLength="300" />
+    <Property Name="Str14" Type="nvarchar" MaxLength="300" />
+    <Property Name="Str15" Type="nvarchar" MaxLength="300" />
+    <Property Name="CreateDate" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TSEO_Keyword">
+    <Key>
+      <PropertyRef Name="ID_Keyword" />
+    </Key>
+    <Property Name="ID_Keyword" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SEO_ID" Type="int" />
+    <Property Name="Keyword" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Chi_Phi" Type="decimal" Precision="9" Scale="2" />
+    <Property Name="CamKet" Type="int" />
+    <Property Name="Status" Type="int" />
+    <Property Name="Link" Type="nvarchar" MaxLength="250" />
+    <Property Name="Current_Index" Type="int" />
+    <Property Name="Phan_Nhom" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Loai_Nhom" Type="int" Nullable="false" />
+    <Property Name="Str1" Type="nvarchar" MaxLength="250" />
+    <Property Name="Str2" Type="nvarchar" MaxLength="250" />
+    <Property Name="Int1" Type="int" />
+    <Property Name="Int2" Type="int" />
+    <Property Name="Ngay_Xong_Bai" Type="datetime" />
+    <Property Name="Ngay_Xong_Bai_Du_Kien" Type="datetime" />
+    <Property Name="Link_Google_Doc" Type="nvarchar" MaxLength="150" />
+    <Property Name="Nguoi_Viet" Type="nvarchar" MaxLength="50" />
+    <Property Name="Nguoi_Duyet" Type="nvarchar" MaxLength="50" />
+    <Property Name="Trang_Thai_Viet_Bai" Type="int" />
+    <Property Name="Create_Date" Type="datetime" />
+    <Property Name="Last_Index" Type="int" />
+    <Property Name="Last_Index_Date" Type="datetime" />
+    <Property Name="MetaTitle" Type="nvarchar" MaxLength="250" />
+    <Property Name="MetaDes" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="TSEO_Log">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ref_ID" Type="int" Nullable="false" />
+    <Property Name="Ref_Type" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="Log_Date" Type="datetime" Nullable="false" />
+    <Property Name="Log_Type" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Log_Value_Int" Type="int" />
+    <Property Name="Log_Value_Varchar" Type="nvarchar" MaxLength="250" />
+    <Property Name="Log_Value_DateTime" Type="datetime" />
+    <Property Name="User_ID" Type="int" />
+    <Property Name="Int10" Type="int" />
+    <Property Name="Int11" Type="int" />
+    <Property Name="Int12" Type="int" />
+    <Property Name="Str10" Type="nvarchar" MaxLength="50" />
+    <Property Name="Str11" Type="nvarchar" MaxLength="50" />
+    <Property Name="Str12" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TSubTerritory">
+    <Key>
+      <PropertyRef Name="SubTerID" />
+    </Key>
+    <Property Name="SubTerID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SubTerName" Type="nvarchar" MaxLength="50" />
+    <Property Name="TerID" Type="int" />
+  </EntityType>
+  <EntityType Name="TTerritory">
+    <Key>
+      <PropertyRef Name="TerID" />
+    </Key>
+    <Property Name="TerID" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+    <Property Name="TerName" Type="nvarchar" MaxLength="50" />
+    <Property Name="AreaID" Type="int" />
+  </EntityType>
+  <Association Name="FK_TBaseCode_TGroupBaseCode">
+    <End Role="TGroupBaseCode" Type="Self.TGroupBaseCode" Multiplicity="0..1" />
+    <End Role="TBaseCode" Type="Self.TBaseCode" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TGroupBaseCode">
+        <PropertyRef Name="GroupID" />
+      </Principal>
+      <Dependent Role="TBaseCode">
+        <PropertyRef Name="GroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Function Name="p_TTerritory_Rows" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="intPage" Type="int" Mode="In" />
+    <Parameter Name="intPageSize" Type="int" Mode="In" />
+    <Parameter Name="intArea" Type="int" Mode="In" />
+    <Parameter Name="strSearch" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="intSortOption" Type="int" Mode="In" />
+    <Parameter Name="intSortType" Type="int" Mode="In" />
+  </Function>
+  <EntityContainer Name="SERVIERModelStoreContainer">
+    <EntitySet Name="A_ChuongTrinh" EntityType="Self.A_ChuongTrinh" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="A_Giang_Vien" EntityType="Self.A_Giang_Vien" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="A_HocVien" EntityType="Self.A_HocVien" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="A_Khoa_Hoc" EntityType="Self.A_Khoa_Hoc" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="A_NguoiMat" EntityType="Self.A_NguoiMat" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="A_Vi_Tri_O" EntityType="Self.A_Vi_Tri_O" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TArea" EntityType="Self.TArea" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TBaseCode" EntityType="Self.TBaseCode" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TCommon" EntityType="Self.TCommon" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TCommonFile" EntityType="Self.TCommonFile" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TConfig" EntityType="Self.TConfig" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TContract" EntityType="Self.TContract" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TContractType" EntityType="Self.TContractType" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TCustomer" EntityType="Self.TCustomer" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TCustomer_NguoiLienLac" EntityType="Self.TCustomer_NguoiLienLac" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TCustomer_NhatKyLamViec" EntityType="Self.TCustomer_NhatKyLamViec" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TEmployee" EntityType="Self.TEmployee" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TGroupBaseCode" EntityType="Self.TGroupBaseCode" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TJobTitle" EntityType="Self.TJobTitle" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TLanguage" EntityType="Self.TLanguage" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TProject" EntityType="Self.TProject" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TProject_SEO" EntityType="Self.TProject_SEO" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TRegion" EntityType="Self.TRegion" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TReply" EntityType="Self.TReply" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TSales" EntityType="Self.TSales" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TSEO_BaiViet" EntityType="Self.TSEO_BaiViet" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TSEO_Category_BaiViet" EntityType="Self.TSEO_Category_BaiViet" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TSEO_GetContent" EntityType="Self.TSEO_GetContent" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TSEO_Keyword" EntityType="Self.TSEO_Keyword" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TSEO_Log" EntityType="Self.TSEO_Log" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TSubTerritory" EntityType="Self.TSubTerritory" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TTerritory" EntityType="Self.TTerritory" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_TBaseCode_TGroupBaseCode" Association="Self.FK_TBaseCode_TGroupBaseCode">
+      <End Role="TGroupBaseCode" EntitySet="TGroupBaseCode" />
+      <End Role="TBaseCode" EntitySet="TBaseCode" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

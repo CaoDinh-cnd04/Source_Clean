@@ -1,0 +1,87 @@
+*{margin: 0; padding: 0;}
+
+#nav, #nav ul {
+    list-style:  none;
+    position: relative;
+    line-height: 1.5em;
+}
+
+
+
+#nav a:link, #nav a:active,
+#nav a:visited {
+    display: block;
+    padding: 0px 5px;
+    color: white;
+    text-decoration: none;
+    height:22px;
+    padding:5px 3px 3px 5px;
+}
+
+#nav a:hover {
+    color: #333;
+}
+
+#nav li {
+    float: left;
+    position: relative;
+    padding-right: 25px;
+    margin-left: 25px;
+    border-right:1px dotted #ededed;
+}
+
+#nav li:last-child {
+    border-right:none !important;
+}
+
+#nav ul {
+    position: absolute;
+    width: 12em;
+    top: 30px;
+    right:0px;
+    display: none;
+    padding:0px;
+    margin:0px;
+    width:183px;
+}
+#nav ul li{
+    width:150px;
+    border-right:none !important;
+}
+
+
+
+#nav li ul a {
+    width: 150px !important;
+    float: left;
+    background:#5197FF;
+    border:none;
+    border-bottom:1px solid #0055A8;
+}
+
+#nav ul ul {
+    top: auto;
+}
+
+#nav ul ul li{
+}
+
+
+#nav li ul ul {
+    right:176px;
+}
+
+#nav li:hover ul ul, 
+#nav li:hover ul ul ul,
+#nav li:hover ul ul ul ul {
+    display: none;
+}
+
+#nav li:hover ul,
+#nav li li:hover ul,
+#nav li li li:hover ul,
+#nav li li li li:hover ul {
+    display: block;
+}
+
+

@@ -1,0 +1,976 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="MainProjectModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+  <EntityContainer Name="MainProjectEntities" annotation:LazyLoadingEnabled="true">
+    <FunctionImport Name="RowsTCustomer">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsCutomerSearch">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intIsHaveBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intCustomerType" Mode="In" Type="Int32" />
+      <Parameter Name="intSearchType" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="strSearchText" Mode="In" Type="String" />
+      <Parameter Name="intGeoType" Mode="In" Type="Int32" />
+      <Parameter Name="intGeoID" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTerritoryByListAreaID">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="strAreaIDs" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="RowSubTerByListTerID">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="strTerIDs" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTArea">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTProduct">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowProductSearch">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intSearchType" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="intISPromote" Mode="In" Type="Int32" />
+      <Parameter Name="strSearchText" Mode="In" Type="String" />
+      <Parameter Name="intProductGroupID" Mode="In" Type="Int32" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="ProductCount" ReturnType="Collection(Int32)">
+      <Parameter Name="intSearchType" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="intISPromote" Mode="In" Type="Int32" />
+      <Parameter Name="strSearchText" Mode="In" Type="String" />
+      <Parameter Name="intProductGroupID" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="CustomerCount" ReturnType="Collection(Int32)">
+      <Parameter Name="intBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intIsHaveBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intCustomerType" Mode="In" Type="Int32" />
+      <Parameter Name="intSearchType" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="strSearchText" Mode="In" Type="String" />
+      <Parameter Name="intGeoType" Mode="In" Type="Int32" />
+      <Parameter Name="intGeoID" Mode="In" Type="Int32" />
+      <Parameter Name="intDistributor" Mode="In" Type="Int32" />
+      <Parameter Name="intCustOfAgent" Mode="In" Type="Int32" />
+      <Parameter Name="intIsAgent" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="Area_Search">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intRegion" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+      <Parameter Name="strKeyWord" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="Area_Count" ReturnType="Collection(Int32)">
+      <Parameter Name="intRegion" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="strKeyWord" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTTarget">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTTarget_Error">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTTeam">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intVersion" Mode="In" Type="Int32" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTAlocation">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTJobTitle">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTSector">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTEmployee">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intVersionID" Mode="In" Type="Int32" />
+      <Parameter Name="intJob" Mode="In" Type="Int32" />
+      <Parameter Name="strKeyWord" Mode="In" Type="String" />
+      <Parameter Name="intTeam" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+      <Parameter Name="strSector" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="Restore_Row">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="TCustomerCountALL" ReturnType="Collection(Int32)" />
+    <FunctionImport Name="p_TCustomerSearch_Rows_Sort">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intSearchType" Mode="In" Type="Int32" />
+      <Parameter Name="strSearchText" Mode="In" Type="String" />
+      <Parameter Name="intGeoType" Mode="In" Type="Int32" />
+      <Parameter Name="intGeoID" Mode="In" Type="Int32" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowsTCustomerType">
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TProductGroup_Rows">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TBrick_Rows_Sort">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="strSectorIDs" Mode="In" Type="String" />
+      <Parameter Name="intImportStatus" Mode="In" Type="Int32" />
+      <Parameter Name="intVersionID" Mode="In" Type="Int32" />
+      <Parameter Name="intStatusID" Mode="In" Type="Int32" />
+      <Parameter Name="strBrickName" Mode="In" Type="String" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+      <Parameter Name="intAreaID" Mode="In" Type="Int32" />
+      <Parameter Name="intRegionID" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="RowDisributor">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="Count_Employee_Allocation" ReturnType="Collection(Int32)">
+      <Parameter Name="strSector" Mode="In" Type="String" />
+      <Parameter Name="strKeyWord" Mode="In" Type="String" />
+      <Parameter Name="intTeam" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TCustomerSearch_Rows_Sort2">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intIsHaveBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="strCustomerTypeIDs" Mode="In" Type="String" />
+      <Parameter Name="intSearchType" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="strSearchText" Mode="In" Type="String" />
+      <Parameter Name="intGeoType" Mode="In" Type="Int32" />
+      <Parameter Name="intGeoID" Mode="In" Type="Int32" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+      <Parameter Name="intDistributor" Mode="In" Type="Int32" />
+      <Parameter Name="intCustOfAgent" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TCustomerCount2" ReturnType="Collection(Int32)">
+      <Parameter Name="intBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intIsHaveBrick" Mode="In" Type="Int32" />
+      <Parameter Name="strCustomerTypeIDs" Mode="In" Type="String" />
+      <Parameter Name="intSearchType" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="strSearchText" Mode="In" Type="String" />
+      <Parameter Name="intGeoType" Mode="In" Type="Int32" />
+      <Parameter Name="intGeoID" Mode="In" Type="Int32" />
+      <Parameter Name="intDistributor" Mode="In" Type="Int32" />
+      <Parameter Name="intCustOfAgent" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TCustomer_Get_NewID" ReturnType="Collection(Int64)">
+      <Parameter Name="strPrefix" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="p_TEmployee_Count" ReturnType="Collection(Int32)">
+      <Parameter Name="intJob" Mode="In" Type="Int32" />
+      <Parameter Name="intVersionID" Mode="In" Type="Int32" />
+      <Parameter Name="strKeyWord" Mode="In" Type="String" />
+      <Parameter Name="intTeam" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="strSector" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="p_TCustomerSearch_Count_Sort" ReturnType="Collection(Int32)">
+      <Parameter Name="intBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intIsHaveBrick" Mode="In" Type="Int32" />
+      <Parameter Name="intCustomerType" Mode="In" Type="Int32" />
+      <Parameter Name="intSearchType" Mode="In" Type="Int32" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+      <Parameter Name="strSearchText" Mode="In" Type="String" />
+      <Parameter Name="intGeoType" Mode="In" Type="Int32" />
+      <Parameter Name="intGeoID" Mode="In" Type="Int32" />
+      <Parameter Name="intDistributor" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TImportProduct_Search">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intDistributor" Mode="In" Type="Int32" />
+      <Parameter Name="strProduct" Mode="In" Type="String" />
+      <Parameter Name="FromDate" Mode="In" Type="DateTime" />
+      <Parameter Name="ToDate" Mode="In" Type="DateTime" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TImportProduct_Count" ReturnType="Collection(Int32)">
+      <Parameter Name="intDistributor" Mode="In" Type="Int32" />
+      <Parameter Name="strProduct" Mode="In" Type="String" />
+      <Parameter Name="FromDate" Mode="In" Type="DateTime" />
+      <Parameter Name="ToDate" Mode="In" Type="DateTime" />
+    </FunctionImport>
+    <FunctionImport Name="p_TRegion_Search_Rows">
+      <Parameter Name="strText" Mode="In" Type="String" />
+      <Parameter Name="intStatus" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TTerritory_Rows">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="intArea" Mode="In" Type="Int32" />
+      <Parameter Name="strSearch" Mode="In" Type="String" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TTerritory_Count" ReturnType="Collection(Int32)">
+      <Parameter Name="strArea" Mode="In" Type="String" />
+      <Parameter Name="strSearch" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="p_TSubTerritory_Rows">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="strTer" Mode="In" Type="String" />
+      <Parameter Name="strSearch" Mode="In" Type="String" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="p_TSubTerritory_Count" ReturnType="Collection(Int32)">
+      <Parameter Name="strTer" Mode="In" Type="String" />
+      <Parameter Name="strSearch" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="p_TTarget_Count" ReturnType="Collection(Int32)">
+      <Parameter Name="strSector" Mode="In" Type="String" />
+      <Parameter Name="strSubSector" Mode="In" Type="String" />
+      <Parameter Name="intTeam" Mode="In" Type="Int32" />
+      <Parameter Name="strRepName" Mode="In" Type="String" />
+      <Parameter Name="strProduct" Mode="In" Type="String" />
+      <Parameter Name="strYear" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="p_TTarget_Row">
+      <Parameter Name="intPage" Mode="In" Type="Int32" />
+      <Parameter Name="intPageSize" Mode="In" Type="Int32" />
+      <Parameter Name="strSector" Mode="In" Type="String" />
+      <Parameter Name="strSubSector" Mode="In" Type="String" />
+      <Parameter Name="intTeam" Mode="In" Type="Int32" />
+      <Parameter Name="strRepName" Mode="In" Type="String" />
+      <Parameter Name="strProduct" Mode="In" Type="String" />
+      <Parameter Name="strYear" Mode="In" Type="String" />
+      <Parameter Name="intSortOption" Mode="In" Type="Int32" />
+      <Parameter Name="intSortType" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <EntitySet Name="TAreas" EntityType="MainProjectModel.TArea" />
+    <EntitySet Name="TSubTerritories" EntityType="MainProjectModel.TSubTerritory" />
+    <EntitySet Name="TTerritories" EntityType="MainProjectModel.TTerritory" />
+    <AssociationSet Name="FK_TTerritory_TArea" Association="MainProjectModel.FK_TTerritory_TArea">
+      <End Role="TArea" EntitySet="TAreas" />
+      <End Role="TTerritory" EntitySet="TTerritories" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TSubTerritory_TTerritory" Association="MainProjectModel.FK_TSubTerritory_TTerritory">
+      <End Role="TTerritory" EntitySet="TTerritories" />
+      <End Role="TSubTerritory" EntitySet="TSubTerritories" />
+    </AssociationSet>
+    <EntitySet Name="TBaseCodes" EntityType="MainProjectModel.TBaseCode" />
+    <EntitySet Name="TGroupBaseCodes" EntityType="MainProjectModel.TGroupBaseCode" />
+    <AssociationSet Name="FK_TBaseCode_TGroupBaseCode" Association="MainProjectModel.FK_TBaseCode_TGroupBaseCode">
+      <End Role="TGroupBaseCode" EntitySet="TGroupBaseCodes" />
+      <End Role="TBaseCode" EntitySet="TBaseCodes" />
+    </AssociationSet>
+    <EntitySet Name="TConfigs" EntityType="MainProjectModel.TConfig" />
+    <EntitySet Name="TRegions" EntityType="MainProjectModel.TRegion" />
+    <AssociationSet Name="FK_TArea_TRegion" Association="MainProjectModel.FK_TArea_TRegion">
+      <End Role="TRegion" EntitySet="TRegions" />
+      <End Role="TArea" EntitySet="TAreas" />
+    </AssociationSet>
+    <EntitySet Name="TCustomers" EntityType="MainProjectModel.TCustomer" />
+    <EntitySet Name="TProducts" EntityType="MainProjectModel.TProduct" />
+    <EntitySet Name="TBuys" EntityType="MainProjectModel.TBuy" />
+    <EntitySet Name="TCommonFiles" EntityType="MainProjectModel.TCommonFile" />
+    <EntitySet Name="TContracts" EntityType="MainProjectModel.TContract" />
+    <EntitySet Name="TEmployees" EntityType="MainProjectModel.TEmployee" />
+    <EntitySet Name="TEstimatePays" EntityType="MainProjectModel.TEstimatePay" />
+    <EntitySet Name="TEstimateReceives" EntityType="MainProjectModel.TEstimateReceive" />
+    <EntitySet Name="TJobTitles" EntityType="MainProjectModel.TJobTitle" />
+    <EntitySet Name="TLanguages" EntityType="MainProjectModel.TLanguage" />
+    <EntitySet Name="TPayments" EntityType="MainProjectModel.TPayment" />
+    <EntitySet Name="TProduct_HopDong" EntityType="MainProjectModel.TProduct_HopDong" />
+    <EntitySet Name="TProduct_HopDong_Detail" EntityType="MainProjectModel.TProduct_HopDong_Detail" />
+    <EntitySet Name="TProjects" EntityType="MainProjectModel.TProject" />
+    <EntitySet Name="TSalaries" EntityType="MainProjectModel.TSalary" />
+    <EntitySet Name="TSalary_Detail" EntityType="MainProjectModel.TSalary_Detail" />
+    <EntitySet Name="TSalaryLevels" EntityType="MainProjectModel.TSalaryLevel" />
+    <EntitySet Name="TSales" EntityType="MainProjectModel.TSale" />
+    <AssociationSet Name="FK_TContract_TCustomer" Association="MainProjectModel.FK_TContract_TCustomer">
+      <End Role="TCustomer" EntitySet="TCustomers" />
+      <End Role="TContract" EntitySet="TContracts" />
+    </AssociationSet>
+    <EntitySet Name="TProduct_Nhap_Xuat_Ton_Tru" EntityType="MainProjectModel.TProduct_Nhap_Xuat_Ton_Tru" />
+    <EntitySet Name="TProduct_SoLuong_Theo_CuaHang" EntityType="MainProjectModel.TProduct_SoLuong_Theo_CuaHang" />
+    <EntitySet Name="A_ChuongTrinh" EntityType="MainProjectModel.A_ChuongTrinh" />
+    <EntitySet Name="A_Giang_Vien" EntityType="MainProjectModel.A_Giang_Vien" />
+    <EntitySet Name="A_HocVien" EntityType="MainProjectModel.A_HocVien" />
+    <EntitySet Name="A_Khoa_Hoc" EntityType="MainProjectModel.A_Khoa_Hoc" />
+    <EntitySet Name="A_Khoa_Hoc_Giang_Vien" EntityType="MainProjectModel.A_Khoa_Hoc_Giang_Vien" />
+    <EntitySet Name="A_Khoa_Hoc_Hoc_Vien" EntityType="MainProjectModel.A_Khoa_Hoc_Hoc_Vien" />
+    <EntitySet Name="TCustomer_NguoiLienLac" EntityType="MainProjectModel.TCustomer_NguoiLienLac" />
+    <EntitySet Name="TCustomer_NhatKyLamViec" EntityType="MainProjectModel.TCustomer_NhatKyLamViec" />
+  </EntityContainer>
+  <EntityType Name="TArea">
+    <Key>
+      <PropertyRef Name="AreaID" />
+    </Key>
+    <Property Type="Int32" Name="AreaID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="AreaName" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Type="Int32" Name="RegionID" />
+    <Property Type="Int32" Name="SortOrder" />
+    <Property Type="Int32" Name="Status" />
+    <NavigationProperty Name="TTerritories" Relationship="MainProjectModel.FK_TTerritory_TArea" FromRole="TArea" ToRole="TTerritory" />
+    <NavigationProperty Name="TRegion" Relationship="MainProjectModel.FK_TArea_TRegion" FromRole="TArea" ToRole="TRegion" />
+  </EntityType>
+  <EntityType Name="TSubTerritory">
+    <Key>
+      <PropertyRef Name="SubTerID" />
+    </Key>
+    <Property Type="Int32" Name="SubTerID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="SubTerName" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Type="Int32" Name="TerID" />
+    <NavigationProperty Name="TTerritory" Relationship="MainProjectModel.FK_TSubTerritory_TTerritory" FromRole="TSubTerritory" ToRole="TTerritory" />
+  </EntityType>
+  <EntityType Name="TTerritory">
+    <Key>
+      <PropertyRef Name="TerID" />
+    </Key>
+    <Property Type="Int32" Name="TerID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="TerName" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Type="Int32" Name="AreaID" />
+    <NavigationProperty Name="TArea" Relationship="MainProjectModel.FK_TTerritory_TArea" FromRole="TTerritory" ToRole="TArea" />
+    <NavigationProperty Name="TSubTerritories" Relationship="MainProjectModel.FK_TSubTerritory_TTerritory" FromRole="TTerritory" ToRole="TSubTerritory" />
+  </EntityType>
+  <Association Name="FK_TTerritory_TArea">
+    <End Type="MainProjectModel.TArea" Role="TArea" Multiplicity="0..1" />
+    <End Type="MainProjectModel.TTerritory" Role="TTerritory" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TArea">
+        <PropertyRef Name="AreaID" />
+      </Principal>
+      <Dependent Role="TTerritory">
+        <PropertyRef Name="AreaID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TSubTerritory_TTerritory">
+    <End Type="MainProjectModel.TTerritory" Role="TTerritory" Multiplicity="0..1" />
+    <End Type="MainProjectModel.TSubTerritory" Role="TSubTerritory" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TTerritory">
+        <PropertyRef Name="TerID" />
+      </Principal>
+      <Dependent Role="TSubTerritory">
+        <PropertyRef Name="TerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TBaseCode">
+    <Key>
+      <PropertyRef Name="BaseID" />
+    </Key>
+    <Property Name="BaseID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="GroupID" Type="Int32" />
+    <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="SortOrder" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+    <Property Name="Option1" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Option2" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Option3" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TGroupBaseCode" Relationship="MainProjectModel.FK_TBaseCode_TGroupBaseCode" FromRole="TBaseCode" ToRole="TGroupBaseCode" />
+  </EntityType>
+  <EntityType Name="TGroupBaseCode">
+    <Key>
+      <PropertyRef Name="GroupID" />
+    </Key>
+    <Property Name="GroupID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ParentID" Type="Int32" />
+    <Property Name="SortOrder" Type="Int32" />
+    <Property Name="KeyWord" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="TBaseCodes" Relationship="MainProjectModel.FK_TBaseCode_TGroupBaseCode" FromRole="TGroupBaseCode" ToRole="TBaseCode" />
+  </EntityType>
+  <Association Name="FK_TBaseCode_TGroupBaseCode">
+    <End Type="MainProjectModel.TGroupBaseCode" Role="TGroupBaseCode" Multiplicity="0..1" />
+    <End Type="MainProjectModel.TBaseCode" Role="TBaseCode" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TGroupBaseCode">
+        <PropertyRef Name="GroupID" />
+      </Principal>
+      <Dependent Role="TBaseCode">
+        <PropertyRef Name="GroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TConfig">
+    <Key>
+      <PropertyRef Name="ConfigID" />
+    </Key>
+    <Property Name="ConfigID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ConfigName" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="ConfigValue" Type="String" MaxLength="550" FixedLength="false" Unicode="true" />
+    <Property Name="ConfigType" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="TRegion">
+    <Key>
+      <PropertyRef Name="RegionID" />
+    </Key>
+    <Property Name="RegionID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="RegionName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ParentID" Type="Int32" />
+    <Property Name="SortOrder" Type="Int32" />
+    <Property Name="Status" Type="Int32" />
+    <NavigationProperty Name="TAreas" Relationship="MainProjectModel.FK_TArea_TRegion" FromRole="TRegion" ToRole="TArea" />
+  </EntityType>
+  <Association Name="FK_TArea_TRegion">
+    <End Type="MainProjectModel.TRegion" Role="TRegion" Multiplicity="0..1" />
+    <End Type="MainProjectModel.TArea" Role="TArea" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TRegion">
+        <PropertyRef Name="RegionID" />
+      </Principal>
+      <Dependent Role="TArea">
+        <PropertyRef Name="RegionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TCustomer">
+    <Key>
+      <PropertyRef Name="CustomerID" />
+    </Key>
+    <Property Name="CustomerID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CustomerCode" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CustomerName" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Nguoi_Dai_Dien" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="NDD_Chuc_Vu" Type="Int32" />
+    <Property Name="NDD_Gioi_Tinh" Type="Int32" />
+    <Property Name="Address1" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Address2" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="ContactName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ContactEmail" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ContactPhone" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="TaxCode" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Cap_Ngay_Tai" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Phone" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Tel" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Fax" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Status" Type="Int32" />
+    <Property Name="CustomerTypeID" Type="Int32" />
+    <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="RegDate" Type="DateTime" Precision="3" />
+    <Property Name="Reg_ID" Type="Int32" />
+    <Property Name="RegionID" Type="Int32" Nullable="false" />
+    <Property Name="AreaID" Type="Int32" />
+    <Property Name="TerID" Type="Int32" />
+    <Property Name="SubTerID" Type="Int32" />
+    <Property Name="CustomerSourceID" Type="Int32" />
+    <Property Name="Note" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="BankCode" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="Bank" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="BankOwner" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CustomerSource" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Modify_Date" Type="DateTime" Precision="3" />
+    <Property Name="Modify_ID" Type="Int32" />
+    <Property Name="Nganh_Nghe" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Qui_Mo" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Loai_Hinh_ID" Type="Int32" />
+    <Property Name="Linh_Vuc_ID" Type="Int32" />
+    <Property Name="Staff_ID" Type="Int32" Nullable="false" />
+    <Property Name="Tiem_Nang_ID" Type="Int32" Nullable="false" />
+    <Property Name="KH_Cong_Ty" Type="Boolean" Nullable="false" />
+    <NavigationProperty Name="TContracts" Relationship="MainProjectModel.FK_TContract_TCustomer" FromRole="TCustomer" ToRole="TContract" />
+    <Property Name="NDD_Phong_Ban" Type="Int32" />
+    <Property Name="Total_Contract" Type="Decimal" Nullable="false" Precision="18" Scale="2" />
+    <Property Name="Total_Payment" Type="Decimal" Nullable="false" Precision="18" Scale="2" />
+    <Property Name="Chuong_Trinh_Quan_Tam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="TProduct">
+    <Key>
+      <PropertyRef Name="ProductID" />
+    </Key>
+    <Property Name="ProductID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Model" Type="String" Nullable="false" MaxLength="24" FixedLength="false" Unicode="true" />
+    <Property Name="Keyword" Type="String" Nullable="false" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Quantity" Type="Int32" Nullable="false" />
+    <Property Name="StockStatusID" Type="Int32" Nullable="false" />
+    <Property Name="Image" Type="Int64" Nullable="false" />
+    <Property Name="Category_ID" Type="Int32" />
+    <Property Name="ManufacturerID" Type="Int32" Nullable="false" />
+    <Property Name="Shipping" Type="Int32" Nullable="false" />
+    <Property Name="Price" Type="Decimal" Nullable="false" Precision="15" Scale="4" />
+    <Property Name="Price1" Type="Decimal" Nullable="false" Precision="15" Scale="4" />
+    <Property Name="Price2" Type="Decimal" Nullable="false" Precision="15" Scale="4" />
+    <Property Name="TaxClassID" Type="Int32" Nullable="false" />
+    <Property Name="DateAvailable" Type="DateTime" Precision="3" />
+    <Property Name="Weight" Type="Decimal" Nullable="false" Precision="5" Scale="2" />
+    <Property Name="WeightClassID" Type="Int32" Nullable="false" />
+    <Property Name="SortOrder" Type="Int32" Nullable="false" />
+    <Property Name="Status" Type="Int32" Nullable="false" />
+    <Property Name="RegDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="ModifyDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CountView" Type="Int32" Nullable="false" />
+    <Property Name="CurrencyID" Type="Int32" />
+    <Property Name="Price_Text" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Price_Text_Bef" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="str1" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="str2" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="str3" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="str4" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="str5" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="str6" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="str7" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="str8" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="Name" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="MetaDescription" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="Description" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="TBuy">
+    <Key>
+      <PropertyRef Name="Buy_ID" />
+    </Key>
+    <Property Name="Buy_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Buy_Type" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Title" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Supplier" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Value_Bef_Vat" Type="Decimal" Precision="19" Scale="4" />
+    <Property Name="VAT" Type="Int32" />
+    <Property Name="Value" Type="Decimal" Precision="19" Scale="4" />
+    <Property Name="Payment_Date" Type="DateTime" Precision="3" />
+    <Property Name="Payer" Type="Int32" />
+    <Property Name="Note" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="ForMonth" Type="DateTime" Precision="3" />
+    <Property Name="Create_Date" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="TCommonFile">
+    <Key>
+      <PropertyRef Name="CommonFileID" />
+    </Key>
+    <Property Name="CommonFileID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="RealFileName" Type="String" Nullable="false" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="ServerFileName" Type="String" Nullable="false" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="ServerFilePath" Type="String" MaxLength="1000" FixedLength="false" Unicode="true" />
+    <Property Name="FileSize" Type="Int32" Nullable="false" />
+    <Property Name="MimeType" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="RegDate" Type="DateTime" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="TContract">
+    <Key>
+      <PropertyRef Name="ContractID" />
+    </Key>
+    <Property Name="ContractID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CustomerID" Type="Int64" />
+    <Property Name="ContractCode" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ContactTypeID" Type="Int32" />
+    <Property Name="ValueBefTax" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="VAT" Type="Int32" />
+    <Property Name="Total" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="ValueNextYear" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="SignDate" Type="DateTime" Precision="3" />
+    <Property Name="BeginDate" Type="DateTime" Precision="3" />
+    <Property Name="Day_Demo" Type="Int32" />
+    <Property Name="Days" Type="Int32" />
+    <Property Name="Is_Appendix" Type="Boolean" />
+    <Property Name="EndDate" Type="DateTime" Precision="3" />
+    <Property Name="PaymentPersen" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Note" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Status" Type="Int32" />
+    <Property Name="UserID" Type="Int32" />
+    <Property Name="Create_Date" Type="DateTime" Precision="3" />
+    <Property Name="FileID" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Is_Individual" Type="Boolean" />
+    <Property Name="Domain" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="ParentID" Type="Int64" />
+    <Property Name="Is_Renew" Type="Boolean" />
+    <Property Name="Create_By" Type="Int32" />
+    <Property Name="Modify_Date" Type="DateTime" Precision="3" />
+    <Property Name="Modify_ID" Type="Int32" />
+    <Property Name="Hosting_Package" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Option_1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Option_2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Option_3" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Option_4" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Expire_Date" Type="DateTime" Precision="3" />
+    <Property Name="Renew_Date" Type="DateTime" Precision="3" />
+    <Property Name="Renew_Value" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="Renew_Value_Host" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="Renew_Continue" Type="Boolean" />
+    <Property Name="Renew_Note" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="Renew_Email_Subject" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="Renew_Email_Content" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Renew_Email_Send_Date" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="TCustomer" Relationship="MainProjectModel.FK_TContract_TCustomer" FromRole="TContract" ToRole="TCustomer" />
+  </EntityType>
+  <EntityType Name="TEmployee">
+    <Key>
+      <PropertyRef Name="EmpID" />
+    </Key>
+    <Property Name="EmpID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="EmpCode" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="EmpName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="Image" Type="Int64" />
+    <Property Name="SocialCode" Type="Int64" />
+    <Property Name="BankAccount" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Tel" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Phone" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Address1" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Address2" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="TeamID" Type="Int32" />
+    <Property Name="InputingDate" Type="DateTime" Precision="3" />
+    <Property Name="JobTitleID" Type="Int32" />
+    <Property Name="Status" Type="Int32" />
+  </EntityType>
+  <EntityType Name="TEstimatePay">
+    <Key>
+      <PropertyRef Name="Est_Pay_ID" />
+    </Key>
+    <Property Name="Est_Pay_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Title" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Value" Type="Decimal" Precision="19" Scale="4" />
+    <Property Name="Note" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="ForMonth" Type="DateTime" Precision="3" />
+    <Property Name="Status" Type="Int32" />
+    <Property Name="Create_Date" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="TEstimateReceive">
+    <Key>
+      <PropertyRef Name="Est_Receive_ID" />
+    </Key>
+    <Property Name="Est_Receive_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Title" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Value" Type="Decimal" Precision="19" Scale="4" />
+    <Property Name="Note" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="ForMonth" Type="DateTime" Precision="3" />
+    <Property Name="Status" Type="Int32" />
+    <Property Name="Create_Date" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="TJobTitle">
+    <Key>
+      <PropertyRef Name="JobTitleID" />
+    </Key>
+    <Property Name="JobTitleID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SortOrder" Type="Int32" />
+    <Property Name="JobTitleName" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="ShortName" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Keyword" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="TLanguage">
+    <Key>
+      <PropertyRef Name="LanguageID" />
+    </Key>
+    <Property Name="LanguageID" Type="Int32" Nullable="false" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="32" FixedLength="false" Unicode="true" />
+    <Property Name="Code" Type="String" Nullable="false" MaxLength="5" FixedLength="false" Unicode="true" />
+    <Property Name="Locale" Type="String" Nullable="false" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Image" Type="Int64" />
+    <Property Name="Directory" Type="String" Nullable="false" MaxLength="32" FixedLength="false" Unicode="true" />
+    <Property Name="FileName" Type="String" Nullable="false" MaxLength="64" FixedLength="false" Unicode="true" />
+    <Property Name="SortOrder" Type="Int32" />
+    <Property Name="Status" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TPayment">
+    <Key>
+      <PropertyRef Name="PaymentID" />
+    </Key>
+    <Property Name="PaymentID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ContractID" Type="Int32" />
+    <Property Name="PaymentValue" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="PaymentDate" Type="DateTime" Precision="3" />
+    <Property Name="PaymentTypeID" Type="Int32" />
+    <Property Name="PaymentAccount" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="PaymentBank" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="EmpReceivedID" Type="Int32" />
+  </EntityType>
+  <EntityType Name="TProduct_HopDong">
+    <Key>
+      <PropertyRef Name="HopDongID" />
+    </Key>
+    <Property Name="HopDongID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Ma_KH" Type="Int32" />
+    <Property Name="Ngay" Type="DateTime" Precision="3" />
+    <Property Name="Total" Type="Decimal" Precision="20" Scale="2" />
+    <Property Name="Dat_Coc" Type="Decimal" Precision="20" Scale="2" />
+    <Property Name="Khach_Dem" Type="Decimal" Precision="20" Scale="2" />
+    <Property Name="Tien_Thoi" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="CreateDate" Type="DateTime" Precision="3" />
+    <Property Name="status" Type="Int32" />
+    <Property Name="Loai_HD" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Thanh_Toan" Type="Decimal" Nullable="false" Precision="18" Scale="2" />
+    <Property Name="Giam_Gia" Type="Decimal" Nullable="false" Precision="18" Scale="2" />
+    <Property Name="Giam_Tien_Le" Type="Decimal" Nullable="false" Precision="18" Scale="2" />
+    <Property Name="Ngay_Hen_Thanh_Toan" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="TProduct_HopDong_Detail">
+    <Key>
+      <PropertyRef Name="DetailID" />
+    </Key>
+    <Property Name="DetailID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="HopDongID" Type="Int64" />
+    <Property Name="ProductID" Type="Int32" />
+    <Property Name="Price" Type="Decimal" Precision="20" Scale="2" />
+    <Property Name="So_Luong" Type="Int32" />
+    <Property Name="Giam_Gia_Phan_Tram" Type="Int32" />
+    <Property Name="Giam_Gia" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="status" Type="Int32" />
+    <Property Name="Ngay" Type="DateTime" Precision="3" />
+    <Property Name="Thanh_tien" Type="Decimal" Precision="20" Scale="2" />
+  </EntityType>
+  <EntityType Name="TProject">
+    <Key>
+      <PropertyRef Name="ProjectID" />
+    </Key>
+    <Property Name="ProjectID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CustomerID" Type="Int32" />
+    <Property Name="RegDate" Type="DateTime" Precision="3" />
+    <Property Name="StartDate" Type="DateTime" Precision="3" />
+    <Property Name="EndDate" Type="DateTime" Precision="3" />
+    <Property Name="ProjectTypeID" Type="Int32" />
+    <Property Name="DomainName" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="HostID" Type="Int32" />
+    <Property Name="WebsiteID" Type="Int32" />
+    <Property Name="Status" Type="Int32" />
+    <Property Name="EmployeeID" Type="Int32" />
+    <Property Name="Note" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="TSalary">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Year" Type="Int32" />
+    <Property Name="Month" Type="Int32" />
+    <Property Name="User_ID" Type="Int32" />
+    <Property Name="Create_Date" Type="DateTime" Precision="3" />
+    <Property Name="Create_ID" Type="Int32" />
+    <Property Name="Modify_Date" Type="DateTime" Precision="3" />
+    <Property Name="Modify_ID" Type="Int32" />
+  </EntityType>
+  <EntityType Name="TSalary_Detail">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Salary_ID" Type="Int64" />
+    <Property Name="User_ID" Type="Int32" />
+    <Property Name="Type" Type="Int32" />
+    <Property Name="Name" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Status" Type="Int32" />
+    <Property Name="Value" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="Sort_Order" Type="Int32" />
+  </EntityType>
+  <EntityType Name="TSalaryLevel">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Sale_From" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="Sale_To" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="Value" Type="Decimal" Precision="18" Scale="4" />
+    <Property Name="From_Date" Type="DateTime" Precision="3" />
+    <Property Name="To_Date" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="TSale">
+    <Key>
+      <PropertyRef Name="SaleID" />
+    </Key>
+    <Property Name="SaleID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Title" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="Sale_Type" Type="Int32" />
+    <Property Name="ContractID" Type="Int32" />
+    <Property Name="UserID" Type="Int32" />
+    <Property Name="CustomerID" Type="Int32" />
+    <Property Name="Value_Bef_VAT" Type="Decimal" Precision="19" Scale="4" />
+    <Property Name="VAT" Type="Int32" />
+    <Property Name="Value" Type="Decimal" Precision="19" Scale="4" />
+    <Property Name="Cashier_Date" Type="DateTime" Precision="3" />
+    <Property Name="Note" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Create_Date" Type="DateTime" Precision="3" />
+    <Property Name="Is_Renew" Type="Boolean" />
+    <Property Name="Option_1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Option_2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Option_3" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Option_4" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Option_5" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <Association Name="FK_TContract_TCustomer">
+    <End Type="MainProjectModel.TCustomer" Role="TCustomer" Multiplicity="0..1" />
+    <End Type="MainProjectModel.TContract" Role="TContract" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TCustomer">
+        <PropertyRef Name="CustomerID" />
+      </Principal>
+      <Dependent Role="TContract">
+        <PropertyRef Name="CustomerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="TProduct_Nhap_Xuat_Ton_Tru">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="CuaHangID" Type="Int32" Nullable="false" />
+    <Property Name="So_Luong" Type="Int32" Nullable="false" />
+    <Property Name="Loai" Type="Int32" Nullable="false" />
+    <Property Name="Ngay" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreateDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreateUser" Type="Int32" Nullable="false" />
+    <Property Name="ID_Ref" Type="Int64" Nullable="false" />
+    <Property Name="So_Luong_Ton" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TProduct_SoLuong_Theo_CuaHang">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="CuaHangID" Type="Int32" Nullable="false" />
+    <Property Name="Quantity" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="A_ChuongTrinh">
+    <Key>
+      <PropertyRef Name="Chuong_Trinh_ID" />
+    </Key>
+    <Property Name="Chuong_Trinh_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Bo_Chuong_Trinh" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Ten_Chuong_Trinh" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Ten_Tieng_Anh" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Ten_Viet_Tat" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Sort_Order" Type="Int32" Nullable="false" />
+    <Property Name="Create_Date" Type="DateTime" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="A_Giang_Vien">
+    <Key>
+      <PropertyRef Name="Giang_Vien_ID" />
+    </Key>
+    <Property Name="Giang_Vien_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Ten" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Dien_Thoai" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="CMND" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="Tai_Khoan_Bank" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Create_Date" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="A_HocVien">
+    <Key>
+      <PropertyRef Name="Hoc_Vien_ID" />
+    </Key>
+    <Property Name="Hoc_Vien_ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Ten" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Chuc_Vu" Type="Int32" Nullable="false" />
+    <Property Name="Di_Dong" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Nguoi_Tao" Type="Int32" Nullable="false" />
+    <Property Name="CustomerID" Type="Int64" Nullable="false" />
+    <Property Name="Create_Date" Type="DateTime" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="A_Khoa_Hoc">
+    <Key>
+      <PropertyRef Name="Khoa_Hoc_ID" />
+    </Key>
+    <Property Name="Khoa_Hoc_ID" Type="Int32" Nullable="false" />
+    <Property Name="Loai" Type="Int32" Nullable="false" />
+    <Property Name="Ten_Chuong_Trinh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Ten_Viet_Tat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Thoi_Gian_P" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Ngay_Khai_Giang" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Ngay_Ket_Thuc" Type="DateTime" Precision="3" />
+    <Property Name="Ma_Khoa_Hoc" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Tinh_Trang" Type="Int32" Nullable="false" />
+    <Property Name="Thoi_Luong" Type="String" MaxLength="5" FixedLength="false" Unicode="true" />
+    <Property Name="Thoi_Gian_Hoc_I" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Dia_Diem_Hoc_I" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Thoi_Luong_Ho_Tro_I" Type="String" MaxLength="5" FixedLength="false" Unicode="true" />
+    <Property Name="Dia_Chi_Hoc_I" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Gia_Tri" Type="Decimal" Nullable="false" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Uu_Dai_P" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P1" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P2" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="Gia_Tri_Dac_Biet_P3" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="Nguoi_Tao" Type="Int32" Nullable="false" />
+    <Property Name="Nguoi_Sua" Type="Int32" Nullable="false" />
+    <Property Name="Create_Date" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Update_Date" Type="DateTime" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="A_Khoa_Hoc_Giang_Vien">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Giang_Vien_ID" Type="Int32" Nullable="false" />
+    <Property Name="Khoa_Hoc_ID" Type="Int32" Nullable="false" />
+    <Property Name="Giang_Phi" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="Trang_Thai_Thanh_Toan" Type="Int32" />
+    <Property Name="Ngay_Thanh_Toan" Type="DateTime" Precision="3" />
+    <Property Name="Ghi_Chu" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Danh_gia_Tieu_Chi_1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Danh_gia_Tieu_Chi_2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Danh_gia_Tieu_Chi_3" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="A_Khoa_Hoc_Hoc_Vien">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Khoa_Hoc_ID" Type="Int32" Nullable="false" />
+    <Property Name="Hoc_Vien_ID" Type="Int64" Nullable="false" />
+    <Property Name="Phi_Hoc_P" Type="Decimal" Nullable="false" Precision="18" Scale="2" />
+    <Property Name="Trinh_Trang_Dong_Phi_P" Type="Int32" Nullable="false" />
+    <Property Name="Tinh_Trang_Hoc" Type="Int32" Nullable="false" />
+    <Property Name="ID_Khoa_Hoc_Chuyen_P" Type="Int32" Nullable="false" />
+    <Property Name="Nhan_Vien_Tu_Van" Type="Int32" />
+  </EntityType>
+  <EntityType Name="TCustomer_NguoiLienLac">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CustomerID" Type="Int64" Nullable="false" />
+    <Property Name="Ten" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Di_Dong" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Chuc_Vu" Type="Int32" Nullable="false" />
+    <Property Name="Trang_Thai" Type="Int32" Nullable="false" />
+    <Property Name="Mo_Ta" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Phong_Ban" Type="Int32" Nullable="false" />
+    <Property Name="Create_Date" Type="DateTime" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="TCustomer_NhatKyLamViec">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CustomerID" Type="Int64" Nullable="false" />
+    <Property Name="Ngay" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Create_Date" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Noi_Dung_Trao_Doi" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="Ket_Qua" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Ke_Hoach" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+  </EntityType>
+</Schema>

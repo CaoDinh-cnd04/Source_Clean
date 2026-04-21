@@ -1,0 +1,259 @@
+﻿<%@ Control Language="C#" AutoEventWireup="true" CodeBehind="TActivity_Report.ascx.cs"
+    Inherits="MainProject.UserControl.TActivity_Report" %>
+<%@ Register Assembly="PQT.Controls" Namespace="PQT.Controls" TagPrefix="pqt" %>
+<%@ Register Assembly="RadCalendar.Net2" Namespace="Telerik.WebControls" TagPrefix="radCln" %>
+<script language="javascript" type="text/javascript">
+    function verify() {
+        msg = "Do you want to delete this item?";
+        return confirm(msg);
+    } 
+
+</script>
+<script type="text/javascript">
+
+    function SetFocus(e) {
+        var keynum;
+        if (window.event) // IE
+            keynum = e.keyCode;
+        else if (e.which) // Netscape/Firefox/Opera
+            keynum = e.which;
+        if (keynum == 13) {
+            var obj = document.getElementById('<%=btnSearch.ClientID %>');
+
+            window.location.href = obj.href
+
+            return false;
+        }
+
+    }
+    function Show_Popup_Photo(p_id) {
+        var url = "/Renderpopup.aspx?muid=TActivity_File_Photo_Popup&id=" + p_id;
+        window.open(url, "TActivity_File_Photo_Popup", "menubar=no,width=825,height=600,scrollbars=yes");
+        return false;
+    }
+
+    function Show_Popup_Doc(p_id) {
+        var url = "/Renderpopup.aspx?muid=TActivity_File_Doc_Popup&id=" + p_id;
+        window.open(url, "TActivity_File_Doc_Popup", "menubar=no,width=825,height=600,scrollbars=yes");
+        return false;
+    }
+
+    function ReloadCustomer() {
+        var btnSearch = document.getElementById('<%=btnSearch.ClientID %>');
+        btnSearch.click();
+
+    }
+
+</script>
+<div class="sb-box">
+    <div class="header">
+        <h3>
+            Report Activity
+        </h3>
+        <asp:LinkButton ID="btnExport" CssClass="button_export" OnClick="btnExport_Click"
+            runat="server">
+                <span>Export</span>
+        </asp:LinkButton>
+    </div>
+    <div class="clear">
+    </div>
+    <div class="search_box">
+        <table class="floatLeft">
+            <tr class="trLabelFilter">
+                <td>
+                    Activity type
+                </td>
+                <td>
+                    Product
+                </td>
+                <td>
+                    Department
+                </td>
+                <td>
+                    Region
+                </td>
+                <td>
+                    From date
+                </td>
+                <td>
+                    To date
+                </td>
+                <td>
+                    Search By
+                </td>
+                <td>
+                    Search Text
+                </td>
+                <td>
+                    &nbsp;
+                </td>
+            </tr>
+            <tr class="trLabelFilter1">
+                <td>
+                    <asp:DropDownList ID="dl_activity_type" runat="server" Width="90px" CssClass="select">
+                    </asp:DropDownList>
+                </td>
+                <td>
+                    <asp:DropDownList ID="dl_product" runat="server" Width="90px" CssClass="select">
+                    </asp:DropDownList>
+                </td>
+                <td>
+                    <asp:DropDownList ID="dl_department" runat="server" Width="90px" CssClass="select">
+                    </asp:DropDownList>
+                </td>
+                <td>
+                    <asp:DropDownList ID="dl_region" CssClass="select" Width="90px" runat="server">
+                    </asp:DropDownList>
+                </td>
+                <td>
+                    <radCln:RadDatePicker ID="txtDateFrom" MinDate="1999-01-01" CssClass="datePicker"
+                        Width="120px" AllowEmpty="false" runat="server" MaxDate="2099-12-16">
+                        <DateInput DisplayPromptChar="_" PromptChar=" " onclick="ShowPopupCalendar(this.id)" DateFormat="dd/MM/yyyy"
+                            Width="170px">
+                        </DateInput>
+                        <PopupButton Visible="True"></PopupButton>
+                    </radCln:RadDatePicker>
+                </td>
+                <td>
+                    <radCln:RadDatePicker ID="txtDateTo" CssClass="datePicker" Width="120px" AllowEmpty="false"
+                        MinDate="1999-01-01" runat="server" MaxDate="2099-12-16">
+                        <DateInput DisplayPromptChar="_" PromptChar=" " onclick="ShowPopupCalendar(this.id)" DateFormat="dd/MM/yyyy"
+                            Width="170px">
+                        </DateInput>
+                        <PopupButton Visible="True"></PopupButton>
+                    </radCln:RadDatePicker>
+                </td>
+                <td>
+                    <asp:DropDownList ID="dl_search_type" Width="90px" CssClass="select" runat="server">
+                        <asp:ListItem Text="All" Value="0"></asp:ListItem>
+                        <asp:ListItem Text="Activity Topic" Value="1"></asp:ListItem>
+                        <asp:ListItem Text="Hospital" Value="2"></asp:ListItem>
+                    </asp:DropDownList>
+                </td>
+                <td>
+                    <asp:TextBox ID="txtKeyword" CssClass="inputtext"  Width="120px" onkeydown="return SetFocus(event);"
+                         runat="server"></asp:TextBox>
+                </td>
+                <td valign="top">
+                    <asp:LinkButton ID="btnSearch" CssClass="button small" OnClick="btnSearch_Click"
+                        runat="server">
+                        <span>Search</span>
+                    </asp:LinkButton>
+                </td>
+            </tr>
+        </table>
+        <table class="floatRight" cellpadding="0" cellspacing="0">
+            <tr class="trLabelFilter1">
+                <td>
+                    Page Size
+                </td>
+            </tr>
+            <tr class="trLabelFilter1">
+                <td>
+                    <asp:DropDownList ID="ddlPageSize" runat="server" CssClass="select" Width="90px">
+                        <asp:ListItem Text="20" Value="20"></asp:ListItem>
+                        <asp:ListItem Text="40" Value="40"></asp:ListItem>
+                        <asp:ListItem Text="60" Value="60"></asp:ListItem>
+                        <asp:ListItem Text="80" Value="80"></asp:ListItem>
+                        <asp:ListItem Text="100" Value="100"></asp:ListItem>
+                    </asp:DropDownList>
+                </td>
+            </tr>
+        </table>
+        <div class="clear">
+        </div>
+    </div>
+    <div class="bcont">
+        <asp:GridView ID="gv_Customer" runat="server" CssClass="infotable Fix_Column" AutoGenerateColumns="false"
+            AlternatingRowStyle-CssClass="bg" Width="100%" 
+            OnRowDataBound="gv_Customer_RowDataBound">
+            <Columns>
+                <asp:TemplateField HeaderText="No." HeaderStyle-Width="20px">
+                    <ItemTemplate>
+                        <%# Eval("NUM")%>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="C" />
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="Activity Type">
+                    <ItemTemplate>
+                        <%# Eval("ActivityType")%>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="Product">
+                    <ItemTemplate>
+                        <%# Eval("Product")%>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="Department">
+                    <ItemTemplate>
+                        <%# Eval("Department")%>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="Hospital">
+                    <ItemTemplate>
+                        <%# Eval("Hospital")%>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="No. of Drs">
+                    <ItemTemplate>
+                        <%# Eval("No_Of_Doctor")%>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="Topic">
+                    <ItemTemplate>
+                        <%# Eval("Topic")%>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="Date">
+                    <ItemTemplate>
+                        <%# Eval("Activity_Date", "{0:yyyy-MM-dd}")%>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="Picture">
+                    <ItemTemplate>
+                        <a href="#" onclick='Show_Popup_Photo(<%# Eval("Activity_ID")%>)' class="btn-2">PHOTOS </a>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <Columns>
+                <asp:TemplateField HeaderText="Document">
+                    <ItemTemplate>
+                        <a href="#" onclick='Show_Popup_Doc(<%# Eval("Activity_ID")%>)' class="btn-2">DOCS</a>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+        </asp:GridView>
+        <div class="pagination">
+            <table border="0" cellspacing="0" cellpadding="0" width="100%">
+                <tr>
+                    <td>
+                        <pqt:PQTPager ID="PQTPager1" NextButtonText=">" PreviousButtonText="<" FirstPageText="I<" LastPageText=">I" runat="server" Width="410px" OnPageIndexChanged="PQTPager1_PageIndexChanged" />
+                    </td>
+                    <td>
+                        <b>Total result: </b>
+                        <asp:Label ID="lblTotal" runat="server" Font-Bold="true" Text=""></asp:Label>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <!-- table, pagination [end] -->
+        <div class=" clear">
+        </div>
+    </div>
+</div>

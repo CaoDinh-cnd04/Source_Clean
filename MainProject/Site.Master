@@ -1,0 +1,349 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="MainProject.SiteMaster" %>
+
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="ajaxToolkit" %>
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="asp" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head runat="server">
+    <title>XVNET Manage System</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=no" />
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <link href="/assets/all.css" rel="stylesheet" type="text/css" />
+
+    <link href="Styles/Site.css?id=1" rel="stylesheet" type="text/css" />
+    <link href="Styles/menu-navi.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/reset.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/css.css" rel="stylesheet" type="text/css" />
+    <link href="css/style.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/main.css?v=106" rel="stylesheet" type="text/css" />
+
+    <script type="text/javascript" src="/assets/all.js"></script>
+    <script type="text/javascript" src="https://code.jquery.com/jquery-3.6.3.js"></script>
+    <script type="text/javascript" src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+
+    <script src="/js/fancybox/lib/jquery.mousewheel-3.0.6.pack.js" type="text/javascript"></script>
+    <script src="/js/fancybox/source/jquery.fancybox.js" type="text/javascript"></script>
+    <link href="/js/fancybox/source/jquery.fancybox.css" rel="stylesheet" type="text/css" />
+
+
+    <script type="text/javascript" src="js/common.js?v=009-<%# DateTime.Now.ToString("HHmmssfff") %>"></script>
+    <script type="text/javascript" src="js/CommPrototype.js?v=102"></script>
+
+
+    <link rel="stylesheet" type="text/css" href="js/dropmenu/style.css?v=102" />
+
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div id="header">
+            <div id="sub-header">
+                <div class="logo" onclick="window.location.href='/default.aspx'">
+                    &nbsp;
+                </div>
+                <div class="login">
+                    <span>Welcome
+                        <asp:Label ID="lblUserName" runat="server" Text="Label"></asp:Label>
+                        <%--<i id="role_name" data-role="<%=this.Role_Name %>">(<%=this.Role_Name %>)</i>--%>
+                    </span>
+                    <asp:HyperLink ID="linkMyProfile" runat="server">Profile</asp:HyperLink>
+                    |
+                        <asp:HyperLink ID="linkLogOut" NavigateUrl="~/logout.aspx" runat="server">"Logout"</asp:HyperLink>
+                    <asp:LoginView ID="HeadLoginView" runat="server" EnableViewState="false">
+                    </asp:LoginView>
+                </div>
+                <div class="mobi_tleft">
+                    <a href="/RenderMain.aspx?muid=TSalesList" class="btn_top_m">I</a>
+                    <a href="/RenderMain.aspx?muid=TBuyList" class="btn_top_m">O</a>
+                    <a href="/RenderMain.aspx?muid=Report_Sales" class="btn_top_m">R</a>
+                    <a href="/RenderMain.aspx?muid=TaskList" class="btn_top_m">TASK</a>
+                    <a href="/logout.aspx" class="btn_top_m">Out</a>
+                </div>
+
+                <div class="ico_menu" onclick="$('.menu-vavi').toggle()">
+                    <div class="bar1"></div>
+                    <div class="bar2"></div>
+                    <div class="bar3"></div>
+                </div>
+                <!--menu navi-->
+                <div class="menu-vavi">
+                    <ul id="nav">
+                        <li class="icon-3"><a href="/RenderMain.aspx?muid=Report_Sales">Reports &darr;</a>
+                            <ul>
+                                <li class="is_sale"><a href="/RenderMain.aspx?muid=Report_Sales">Report Sales</a> </li>
+                                <li><a href="/RenderMain.aspx?muid=Report_SEO&type=93&pID=2112">Report SEO Detail</a></li>
+                                <li><a href="/RenderMain.aspx?muid=Report_SEO_Project">Report SEO</a></li>
+                                <li><a href="/RenderMain.aspx?muid=Report_Lead">Report Lead</a> </li>
+                                <li><a href="/RenderMain.aspx?muid=Report_LogVisit">Report Visit</a> </li>
+                                <li><a href="/RenderMain.aspx?muid=Report_LogRequest">Report Logs</a> </li>
+                                <li class="is_admin"><a href="http://sales.xvnet.vn/RenderMain.aspx?muid=TEstimateReceiveList">Dự tính thu chi - Tết</a> </li>
+                                <li class="is_admin"><a href="http://sales.xvnet.vn/RenderMain.aspx?muid=Report_Estimate_Pay">Report Estimate</a> </li>
+                                <li class="is_admin"><a href="http://sales.xvnet.vn/RenderMain.aspx?muid=TEstimateReceiveList">Dự thu</a> </li>
+                                <li class="is_admin"><a href="http://sales.xvnet.vn/RenderMain.aspx?muid=TEstimatePayList">Dự chi</a> </li>
+                                <li><a href="http://sales.xvnet.vn/RenderMain.aspx?muid=Report_Salary_Sales">Tính lương</a> </li>
+                                <li><a href="http://sales.xvnet.vn/RenderModule.aspx?smid=NewsMng&md=NewsControl.ascx&muid=Thong_Ke_Nghi_Phep&uk=Nghi_Phep">Xin nghỉ phép</a> </li>
+                            </ul>
+                        </li>
+                        <li class="icon-2 is_kythuat"><a href="/RenderMain.aspx?muid=WebsiteMng">WEB IIS</a>
+                            <ul>
+                                <li><a href="/RenderMain.aspx?muid=WebsiteMng_Pools">App Pools IIS</a></li>
+                            </ul>
+                        </li>
+                        <li class="icon-3 is_kythuat"><a href="#">Tool &darr;</a>
+                            <ul>
+                                <li><a href="/RenderMain.aspx?muid=Website_In_Plesk">Website In Plesk & DB</a></li>
+                                <li><a href="/RenderMain.aspx?muid=WebsiteMng_Create_Hosting">Create Hosting</a> </li>
+                                <li><a href="/RenderMain.aspx?muid=Image_Tool">Image Tool</a> </li>
+                                <li><a href="/Page_UserControl.aspx?muid=TSEO_Gemini_Text">Gemini Gen Text</a> </li>
+                                <li><a href="/RenderMain.aspx?muid=SEO_Tool">SEO Tool</a> </li>
+                                <li><a href="/RenderMain.aspx?muid=Tool_CrawlData">Crawl Data</a> </li>
+                                <li><a href="/RenderMain.aspx?muid=Tool_SaveHTMLFull_From_Link">Save Full HTML</a>
+                                    <ul>
+                                        <li><a href="/RenderMain.aspx?muid=Tool_CrawlData">Get link href src</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="/RenderMain.aspx?muid=CommonTool">Common Tool</a>
+                                    <ul>
+                                        <li><a href="/RenderMain.aspx?muid=Tool_Split_Text_File">Split & Run SQL</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="/RenderMain.aspx?muid=WebPImageConvert">WebP Image Convert</a> </li>
+                                <li><a href="/RenderMain.aspx?muid=WebExpress_Create">Create Web Express</a></li>
+                                <li><a href="#" style="width: 40px">DEV &darr;</a>
+                                    <ul>
+                                        <li><a href="/RenderMain.aspx?muid=TServiceList">Dịch vụ</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TEmailAuto">Email Auto</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="icon-2 is_sale"><a href="/RenderMain.aspx?muid=TContract_Renew">Gia hạn &darr;</a>
+                        </li>
+                        <li class="icon-2 is_admin"><a href="/RenderMain.aspx?muid=TSalesList">Thu Chi&darr;</a>
+                            <ul>
+                                <li><a href="/RenderMain.aspx?muid=TSalesEntry&action=addnew">Tạo mới Thu</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TSalesList">Danh sách Thu</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TBuyEntry&action=addnew">Tạo mới Chi</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TBuyList">Danh sách Chi</a></li>
+                            </ul>
+                        </li>
+                        <li class="icon-2"><a href="/RenderMain.aspx?muid=TaskList&board=1">TASK</a>
+                            <ul>
+                                <li><a href="/RenderMain.aspx?muid=TTask_Report_Dashboard">Task Dashboard</a></li>
+                            </ul>
+
+                        </li>
+                        <li class="icon-2"><a href="/RenderMain.aspx?muid=TProjectList_SEO&type=93&tName=SEO">SEO &raquo;</a>
+                            <ul id="ul_seo">
+                                <%-- <li id="li_seo_lastview"> sẽ được inject động bởi JS trong SEO_Tab.ascx --%>
+                                <li><a href="/RenderMain.aspx?muid=Report_SEO_Project">Report SEO</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TSEO_TinDang_List&type=2&p_type=93">Tin đăng</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TDataForSEO_Report_Dashboard">DataForSEO Report</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TSEO_Keyword_Top_Link&type=93&reportType=TopLink&nonAll=0">Từ khóa sắp lên</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TSEO_Keyword_Report_Audit&type=93&reportType=Audit&nonAll=0">Thẻ Meta Bài Viết</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TSEO_Keyword_Report&type=93&reportType=DuyetCheo">Duyệt chéo</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TSEO_Keyword_List&type=93&tName=SEO">All SEO</a></li>
+                                <li><a href="#">Other &raquo;</a>
+                                    <ul>
+                                        <li><a href="/RenderMain.aspx?muid=TSEO_Log_List">SEO Logs</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TSEO_Get_Data_Import&type=News">Get Content - News</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TSEO_Get_Data_Import_Product&type=Product">Get Content - Product</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="icon-2"><a href="/RenderMain.aspx?muid=TProjectList&type=94&tName=Website">Dự án&darr;</a>
+                            <ul>
+                                <li><a href="/RenderMain.aspx?muid=TProjectList&type=94&tName=WEB">WEB</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TProjectList&type=95&tName=QTW">Quản trị web</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TProjectList_SEO&type=93&tName=SEO">SEO</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TProjectList&type=851&tName=ADS">ADS</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TProjectList">Tất cả dự án</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TProjectList&type=97&tName=Marketing">Dự án MAR (bỏ)</a>
+                                </li>
+                                <%-- <li><a href="/RenderMain.aspx?muid=TProjectList&tName=XVNET&custID=40818">Dự án mẫu</a>
+                                    <ul>
+                                        <li><a href="/RenderMain.aspx?muid=TProject_Task&type=97&tName=Marketing&pID=69">SEO-TEMPLATE</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TProject_Task&type=97&tName=Marketing&pID=70">G-Ads-TEMPLATE</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TProject_Task&type=97&tName=Marketing&pID=61">MAR-TEMPLATE</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="/RenderMain.aspx?muid=TProject_Task&tName=ALL&pID=-1&typeTask=1001">ALL DAILY TASK</a></li>
+                                --%>
+                            </ul>
+                        </li>
+                        <%-- <li class="icon-2"><a href="/RenderMain.aspx?muid=TProject_Task&type=96&pID=36&tName=Hướng Dẫn">Hướng dẫn</a>
+                            <ul>
+                                <li><a href="/RenderMain.aspx?muid=TProject_Task&type=96&pID=2111&tName=Hướng Dẫn Google Ads">Google Ads</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TProject_Task&type=96&pID=2124&tName=Hướng Dẫn SEO">SEO</a></li>
+                                <li><a href="/RenderMain.aspx?muid=TProject_Task&type=96&pID=36&tName=Hướng Dẫn Chung">Hướng dẫn chung</a></li>
+
+                            </ul>
+                        </li>--%>
+                        <li class="icon-1"><a href="#">Main &darr;</a>
+                            <ul>
+                                <%--<li><a href="http://sales.xvnet.vn/RenderMain.aspx?muid=TContractList">Quản lý hợp đồng</a></li>--%>
+                                <li><a href="/RenderMain.aspx?muid=Customer">Khách hàng</a>
+                                    <ul>
+                                        <li><a href="/RenderMain.aspx?muid=CustomerEntry&action=addnew">Tạo khách hàng</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=Customer">Khách hàng Old</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="/RenderMain.aspx?muid=TContractList">Quản lý hợp đồng</a></li>
+                                <li><a href="#">Tạo hợp đồng &raquo;</a>
+                                    <ul>
+                                        <li><a href="/RenderMain.aspx?muid=TContractDomainEntry&action=addnew">Hợp đồng Domain</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TContractHostingEntry&action=addnew">Hợp đồng Hosting</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TContractWebsiteEntry&action=addnew">Hợp đồng Website</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TContractMarketingEntry&action=addnew">Hợp đồng Marketing</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TContractEmail_HostingEntry&action=addnew">Hợp đồng Email Hosting</a></li>
+                                        <li><a href="/RenderMain.aspx?muid=TContractEmail_GoogleEntry&action=addnew">Hợp đồng Email Google</a></li>
+
+                                    </ul>
+                                </li>
+                                <li class="is_sale"><a href="/RenderMain.aspx?muid=TRefList">Leads</a></li>
+                            </ul>
+                        </li>
+                        <li class="icon-4 is_kythuat"><a href="#">Admin
+                        &darr;</a>
+                            <ul>
+
+                                <li><a href='/RenderModule.aspx?smid=UserManagement&md=UserControl.ascx&muid=TConfigList'>Config</a>
+                                    <ul>
+                                        <li><a href='/RenderModule.aspx?smid=UserManagement&md=UserControl.ascx&muid=TConfigList&isadmin=1&skey=Zalo'>Config Zalo</a></li>
+                                        <li><a href='/RenderModule.aspx?smid=UserManagement&md=UserControl.ascx&muid=TConfigList&isadmin=1&skey=DataForSEO'>Config DataForSEO</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href='RenderMain.aspx?muid=BaseCode'>BaseCode</a>
+                                    <ul>
+                                        <li><a href="/RenderMain.aspx?muid=BaseCode_Task_Status&Keyword=Task_Status">Task Status </a></li>
+                                    </ul>
+                                </li>
+                                <li class='is_admin'><a href="#">&laquo;Permission</a>
+                                    <ul>
+                                        <li><a href="RenderModule.aspx?smid=UserManagement&md=UserControl.ascx&muid=UserList">User_List</a></li>
+                                        <%--<li><a href="RenderModule.aspx?smid=UserManagement&md=UserControl.ascx&muid=ActionList">
+                                Action List </a></li>--%>
+                                        <li><a href="RenderModule.aspx?smid=UserManagement&md=UserControl.ascx&muid=RoleList">Roles
+                                        </a></li>
+                                        <li><a href="RenderModule.aspx?smid=UserManagement&md=UserControl.ascx&muid=UserMapRoles">Roles_User</a></li>
+                                    </ul>
+                                </li>
+
+                            </ul>
+                        </li>
+                        <%-- <li class="icon-4"><a href="#">Setting &darr;</a>
+                        <ul>
+                            <li><a href="RenderModule.aspx?smid=UserManagement&md=TConfigList.ascx&muid=TConfigList">
+                                Config List</a>.</li>
+                        </ul>
+                    </li>--%>
+                    </ul>
+                </div>
+                <%--<div class="menu-vavi1" style='<%= IsDisplayRoleNotAdmin() %>' >
+                <ul id="nav">
+                    <li class="icon-5"><a href="#">Help &darr;</a>
+                        <ul>
+                            <li ><a href="Upload/help/User Guide-4 Apr-English.pdf" style="width:205px !important;" target="_blank">User Guide Report (English)</a> </li>                          
+                            <li ><a href="Upload/help/User Guide-4 Apr-Vietnamese.pdf" style="width:205px !important;" target="_blank">User Guide Report (Vietnamese)</a> </li>                          
+                        </ul>
+                    </li>
+            </div>--%>
+            </div>
+        </div>
+        <div id="wrapper">
+            <!--container-->
+            <div id="contaner">
+                <div id="content">
+                    <ajaxToolkit:ToolkitScriptManager ID="ToolkitScriptManager1" runat="server">
+                    </ajaxToolkit:ToolkitScriptManager>
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+                </div>
+            </div>
+        </div>
+        <a href="#toEnd" class="toEnd scroll-smooth">&darr;</a>
+        <div id="toEnd"></div>
+        <div id="footer">
+
+            <div id="sub-footer">
+                <div style='float: left; font-size: 16pt; font-weight: bold; padding: 10px 0;'>XMS XVNET</div>
+                <div style='float: right;'>
+                    © 2015 XVNET.VN<br />
+                    All Rights Reserved - Terms of Use
+                </div>
+
+            </div>
+        </div>
+        <div class="pc1">
+            <span class="scrollToTop">
+                <img src="/images/scrolltop.png" alt="" style="width: 30px;" /></span>
+        </div>
+        <script>
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 100) {
+                    $('.scrollToTop').fadeIn();
+                } else {
+                    $('.scrollToTop').fadeOut();
+                }
+            });
+            $('.scrollToTop').click(function () {
+                $('html, body').animate({ scrollTop: 0 }, 800);
+                return false;
+            });
+
+        </script>
+
+        <script type="text/javascript">
+
+            if ('<%= PQT.Common.Helper.ValidateParam("muid", "")%>' == 'TaskList_BK') {
+                $('#header').remove();
+            }
+
+            if ('<%=this.LoginID %>' != 'Tienphamquyet' && '<%=this.LoginID %>' != 'nganctt') {
+                $('.is_admin').hide();
+            }
+
+        <%--    $(document).ready(function () {
+
+                if ('<%=this.Role_Name %>' == 'TuVan' || '<%=this.Role_Name %>' == 'SEOER' || '<%=this.Role_Name %>' == 'Nhap_Lieu') {
+                    $('.is_admin').remove();
+                    $('.is_kythuat').remove();
+                }
+                else if ('<%=this.Role_Name %>' == 'KyThuat') {
+                    $('.is_admin').remove();
+                    $('.is_sale').remove();
+                }
+            });--%>
+
+        </script>
+
+        <script type="text/javascript">
+            // ---- Helper đọc cookie ----
+            function seo_getCookie(name) {
+                var nameEQ = name + "=";
+                var ca = document.cookie.split(';');
+                for (var i = 0; i < ca.length; i++) {
+                    var c = ca[i].trim();
+                    if (c.indexOf(nameEQ) === 0)
+                        return decodeURIComponent(c.substring(nameEQ.length));
+                }
+                return null;
+            }
+
+            // ---- Inject "Last SEO Project" vào menu ul#ul_seo (chạy mọi trang) ----
+            $(document).ready(function () {
+                var lastUrl = seo_getCookie("seo_last_url");
+                if (lastUrl && $("#ul_seo").length > 0) {
+                    $("#ul_seo #li_seo_lastview").remove();
+                    var $li = $('<li id="li_seo_lastview"></li>');
+                    $li.html('<a href="' + lastUrl + '" style="font-weight:bold;">↩ Dự án xem gần nhất</a>');
+                    $("#ul_seo").prepend($li);
+                }
+            });
+        </script>
+
+    </form>
+</body>
+</html>

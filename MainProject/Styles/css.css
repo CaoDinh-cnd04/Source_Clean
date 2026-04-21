@@ -1,0 +1,32 @@
+﻿@charset "utf-8";
+/* CSS Document */
+
+
+#header{ height:85px; background:url(../images/bg-head_02.jpg) top repeat-x #FFF; border-bottom:#005c9b 1px solid;}
+.logo{ background:url(../images/logo.png) no-repeat; width:155px; height:60px; position:absolute;top:3px; left:0px;}
+.login{ position:absolute; right:20px; top:6px; color:#fff;}
+.login a {  font-size:11px;color:#333}
+.login a:hover { color:#fff;}
+#sub-header {
+ margin: 0px 35px;
+ position:relative;
+  height:76px;
+ 
+}
+
+#contaner{
+ margin: -1px 0px 0px 0px; 
+ background-color:#FFF; 
+}
+
+#content {
+ padding:0px 10px 10px 10px;
+}
+#wrapper{ 
+ width:100%; 
+}
+#footer{ background:url(../images/footer.png) repeat-x; height:82px; margin-top:20px;}
+#sub-footer {
+ margin: 0px auto; text-align:right; color:#FFF; padding-top:10px;
+ width:98%; height:72px;
+}
